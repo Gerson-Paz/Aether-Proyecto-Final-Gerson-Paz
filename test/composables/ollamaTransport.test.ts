@@ -56,6 +56,34 @@ it("cancela incluso antes de recibir las cabeceras", async () => {
   expect(api.isLoading.value).toBe(false);
 });
 
+it("informa en español cuando falla la conexión antes de abrir el chat", async () => {
+  vi.stubGlobal("fetch", vi.fn().mockRejectedValue(new TypeError("Failed to fetch")));
+  const api = useOllama();
+  await expect(
+    api.streamChat(
+      { model: AETHER_MODEL, messages: [], stream: true },
+      new AbortController().signal,
+    ),
+  ).rejects.toThrow(
+    `No se pudo recibir la conversación en tiempo real con el modelo ${AETHER_MODEL}`,
+  );
+  expect(api.error.value).toBe(
+    `No se pudo recibir la conversación en tiempo real con el modelo ${AETHER_MODEL}`,
+  );
+  expect(api.isLoading.value).toBe(false);
+});
+
+it("explica en español que el modelo local ya no está disponible", async () => {
+  const fetch = vi.fn().mockResolvedValue(new Response('{"models":[]}'));
+  vi.stubGlobal("fetch", fetch);
+  const api = useOllama();
+  await api.fetchModels();
+  await expect(
+    api.verifyLocalModel(AETHER_MODEL, new AbortController().signal),
+  ).rejects.toThrow("El modelo ya no está disponible.");
+  expect(fetch).toHaveBeenCalledTimes(1);
+});
+
 it("distingue una lista vacía válida de una API inaccesible", async () => {
   const fetch = vi
     .fn()

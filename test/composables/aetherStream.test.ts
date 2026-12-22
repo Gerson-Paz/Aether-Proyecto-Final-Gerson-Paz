@@ -70,4 +70,29 @@ describe("Flujo de Aether AI", () => {
     expect(publish).toHaveBeenCalledExactlyOnceWith("Ya recibido");
     expect(vi.getTimerCount()).toBe(0);
   });
+
+  it("propaga el fallo al abrir el flujo sin publicar ni dejar temporizadores", async () => {
+    const publish = vi.fn();
+    const result = consumeAetherStream(
+      async () => { throw new Error("Ollama no disponible"); },
+      new AbortController(),
+      publish,
+    );
+
+    await expect(result).rejects.toThrow("Ollama no disponible");
+    expect(publish).not.toHaveBeenCalled();
+    expect(vi.getTimerCount()).toBe(0);
+  });
+
+  it("conserva el texto parcial cuando el flujo se corta con un error", async () => {
+    const publish = vi.fn();
+    const result = consumeAetherStream(async () => (async function* () {
+      yield { message: { content: "Respuesta parcial" } };
+      throw new Error("Conexión interrumpida");
+    })(), new AbortController(), publish);
+
+    await expect(result).rejects.toThrow("Conexión interrumpida");
+    expect(publish).toHaveBeenCalledExactlyOnceWith("Respuesta parcial");
+    expect(vi.getTimerCount()).toBe(0);
+  });
 });

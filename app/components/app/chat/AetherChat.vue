@@ -168,6 +168,7 @@ async function generate() {
       }
     });
     if (!answer.content.trim()) {
+      answer.content = "";
       answer.notice = "Ollama no devolvió texto. Puedes reintentar la respuesta.";
       announce(answer.notice);
     } else {
@@ -180,7 +181,7 @@ async function generate() {
     } else if (controller.signal.aborted) {
       notice = "Generación detenida.";
     } else {
-      notice = "Se interrumpió la respuesta de Ollama. Puedes reintentar cuando se restablezca la conexión.";
+      notice = "No se pudo completar la respuesta de Ollama. Puedes reintentarla o enviar otra consulta.";
       void refresh();
     }
     answer.notice = notice;
