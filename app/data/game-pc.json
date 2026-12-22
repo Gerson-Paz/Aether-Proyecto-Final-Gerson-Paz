@@ -1,0 +1,3481 @@
+{
+  "god-of-war": {
+    "steamAppId": 1593500,
+    "steamTitle": "God of War",
+    "source": "https://store.steampowered.com/app/1593500/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=1593500",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg?t=1763059412",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_0858b868ea51d53f73bd805ba7382f027dd33dca.1920x1080.jpg?t=1763059412",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_6eccc970b5de2943546d93d319be1b5c0618f21b.1920x1080.jpg?t=1763059412",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_6eccc970b5de2943546d93d319be1b5c0618f21b.600x338.jpg?t=1763059412"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_f1bff24d3967a21d303d95e11ed892e3d9113057.1920x1080.jpg?t=1763059412",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_f1bff24d3967a21d303d95e11ed892e3d9113057.600x338.jpg?t=1763059412"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_3670ba72c7e3e9c3c3225547ef2c1053504e62b8.1920x1080.jpg?t=1763059412",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_3670ba72c7e3e9c3c3225547ef2c1053504e62b8.600x338.jpg?t=1763059412"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_93a3ca63aa2cd8c675bbb6430324ee3f2d44b845.1920x1080.jpg?t=1763059412",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_93a3ca63aa2cd8c675bbb6430324ee3f2d44b845.600x338.jpg?t=1763059412"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_1bd99270dcbd4ff9fe9c94b0d9c8ffc50ebb42c7.1920x1080.jpg?t=1763059412",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_1bd99270dcbd4ff9fe9c94b0d9c8ffc50ebb42c7.600x338.jpg?t=1763059412"
+      }
+    ],
+    "developer": "Santa Monica Studio, Jetpack Interactive",
+    "publisher": "PlayStation Publishing LLC",
+    "releaseDate": "2022-01-14",
+    "languages": [
+      {
+        "name": "英语",
+        "audio": true
+      },
+      {
+        "name": "法语",
+        "audio": true
+      },
+      {
+        "name": "意大利语",
+        "audio": true
+      },
+      {
+        "name": "德语",
+        "audio": true
+      },
+      {
+        "name": "西班牙语 - 西班牙",
+        "audio": true
+      },
+      {
+        "name": "荷兰语",
+        "audio": false
+      },
+      {
+        "name": "日语",
+        "audio": true
+      },
+      {
+        "name": "韩语",
+        "audio": false
+      },
+      {
+        "name": "波兰语",
+        "audio": true
+      },
+      {
+        "name": "葡萄牙语 - 葡萄牙",
+        "audio": true
+      },
+      {
+        "name": "葡萄牙语 - 巴西",
+        "audio": true
+      },
+      {
+        "name": "俄语",
+        "audio": true
+      },
+      {
+        "name": "西班牙语 - 拉丁美洲",
+        "audio": true
+      },
+      {
+        "name": "土耳其语",
+        "audio": false
+      },
+      {
+        "name": "繁体中文",
+        "audio": false
+      },
+      {
+        "name": "捷克语",
+        "audio": false
+      },
+      {
+        "name": "匈牙利语",
+        "audio": false
+      },
+      {
+        "name": "希腊语",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador"
+    ],
+    "controller": "Completa",
+    "requirements": {
+      "minimum": [
+        "需要 64 位处理器和操作系统",
+        "操作系统: Windows 10",
+        "处理器: Intel i5-2500k (4 core 3.3 GHz) or AMD Ryzen 3 1200 (4 core 3.1 GHz)",
+        "内存: 8 GB RAM",
+        "显卡: NVIDIA GTX 960 (4 GB) or AMD R9 290X (4 GB)",
+        "DirectX 版本: 11",
+        "存储空间: 需要 70 GB 可用空间",
+        "附注事项: DirectX feature level 11_1 required"
+      ],
+      "recommended": [
+        "需要 64 位处理器和操作系统",
+        "操作系统: Windows 10",
+        "处理器: Intel i5-6600k (4 core 3.5 GHz) or AMD Ryzen 5 2400 G (4 core 3.6 GHz)",
+        "内存: 8 GB RAM",
+        "显卡: NVIDIA GTX 1060 (6 GB) or AMD RX 570 (4 GB)",
+        "DirectX 版本: 11",
+        "存储空间: 需要 70 GB 可用空间",
+        "附注事项: DirectX feature level 11_1 required"
+      ]
+    }
+  },
+  "god-of-war-ragnarok": {
+    "steamAppId": 2322010,
+    "steamTitle": "God of War Ragnarök",
+    "source": "https://store.steampowered.com/app/2322010/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=2322010",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_c6240e5611e6aa1c2219dbf778f79b2b5244d912.1920x1080.jpg?t=1776465233",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_7c59382e67eadf779e0e15c3837ee91158237f11.1920x1080.jpg?t=1776465233",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_7c59382e67eadf779e0e15c3837ee91158237f11.600x338.jpg?t=1776465233"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_05f27139b15c5410d07cd59b7b52adbdf73e13da.1920x1080.jpg?t=1776465233",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_05f27139b15c5410d07cd59b7b52adbdf73e13da.600x338.jpg?t=1776465233"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_974a7b998c0c14da7fe52a342cf36c98850a57ac.1920x1080.jpg?t=1776465233",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_974a7b998c0c14da7fe52a342cf36c98850a57ac.600x338.jpg?t=1776465233"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_78350297511e81f287b4bc361935efbc3016f6db.1920x1080.jpg?t=1776465233",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_78350297511e81f287b4bc361935efbc3016f6db.600x338.jpg?t=1776465233"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_7cbcd6847cac4d2d42f496954d0df715c6af0b3a.1920x1080.jpg?t=1776465233",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_7cbcd6847cac4d2d42f496954d0df715c6af0b3a.600x338.jpg?t=1776465233"
+      }
+    ],
+    "developer": "Santa Monica Studio, Jetpack Interactive",
+    "publisher": "PlayStation Publishing LLC",
+    "releaseDate": "2024-09-19",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": true
+      },
+      {
+        "name": "Italian",
+        "audio": true
+      },
+      {
+        "name": "German",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": true
+      },
+      {
+        "name": "Arabic",
+        "audio": true
+      },
+      {
+        "name": "Czech",
+        "audio": false
+      },
+      {
+        "name": "Dutch",
+        "audio": false
+      },
+      {
+        "name": "Greek",
+        "audio": true
+      },
+      {
+        "name": "Hungarian",
+        "audio": false
+      },
+      {
+        "name": "Japanese",
+        "audio": true
+      },
+      {
+        "name": "Korean",
+        "audio": false
+      },
+      {
+        "name": "Polish",
+        "audio": true
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": true
+      },
+      {
+        "name": "Portuguese - Portugal",
+        "audio": true
+      },
+      {
+        "name": "Russian",
+        "audio": true
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Latin America",
+        "audio": true
+      },
+      {
+        "name": "Thai",
+        "audio": false
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      },
+      {
+        "name": "Turkish",
+        "audio": false
+      },
+      {
+        "name": "Croatian",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador"
+    ],
+    "controller": "Completa",
+    "requirements": {
+      "minimum": [
+        "Sistema: Windows 10 20H1",
+        "Procesador: Intel i5-4670k or AMD Ryzen 3 1200",
+        "Memoria: 8 GB RAM",
+        "Gráficos: NVIDIA GTX 1060 (6GB) or AMD RX 5500 XT (8GB) or Intel Arc A750",
+        "DirectX: Version 12",
+        "Almacenamiento: 190 GB de espacio disponible"
+      ],
+      "recommended": [
+        "Sistema: Windows 10 20H1",
+        "Procesador: Intel i5-8600 or AMD Ryzen 5 3600",
+        "Memoria: 16 GB RAM",
+        "Gráficos: NVIDIA RTX 2060 Super or AMD RX 5700 or Intel Arc A770",
+        "DirectX: Version 12",
+        "Almacenamiento: 190 GB de espacio disponible"
+      ]
+    }
+  },
+  "resident-evil-hd-remaster": {
+    "steamAppId": 304240,
+    "steamTitle": "Resident Evil",
+    "source": "https://store.steampowered.com/app/304240/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=304240",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/header.jpg?t=1790560874",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_063bf03851cd3e8bc9746fb4735e1aed2c3843c2.1920x1080.jpg?t=1790560874",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_d75906451d3a57bb8fc65fdea7ce09fbf1d3b726.1920x1080.jpg?t=1790560874",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_d75906451d3a57bb8fc65fdea7ce09fbf1d3b726.600x338.jpg?t=1790560874"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_d27983bb8176325d81cf0ca83dfb30ec247e6f23.1920x1080.jpg?t=1790560874",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_d27983bb8176325d81cf0ca83dfb30ec247e6f23.600x338.jpg?t=1790560874"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_ea73c8a2900d3954fac684104167a6a1eb778026.1920x1080.jpg?t=1790560874",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_ea73c8a2900d3954fac684104167a6a1eb778026.600x338.jpg?t=1790560874"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_2ad5847f8eb39c09187dfafc240bfd821d50a8ba.1920x1080.jpg?t=1790560874",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_2ad5847f8eb39c09187dfafc240bfd821d50a8ba.600x338.jpg?t=1790560874"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_8ff9a328bbfa668034356554ceb3d29a7dc7262f.1920x1080.jpg?t=1790560874",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_8ff9a328bbfa668034356554ceb3d29a7dc7262f.600x338.jpg?t=1790560874"
+      }
+    ],
+    "developer": "CAPCOM Co., Ltd.",
+    "publisher": "CAPCOM Co., Ltd.",
+    "releaseDate": "2015-01-19",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": false
+      },
+      {
+        "name": "Italian",
+        "audio": false
+      },
+      {
+        "name": "German",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": false
+      },
+      {
+        "name": "Japanese",
+        "audio": false
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": false
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador"
+    ],
+    "controller": "Completa",
+    "requirements": {
+      "minimum": [
+        "Sistema: Windows®10",
+        "Procesador: Intel® Core™ 2 Duo 2.4 GHz, AMD Athlon™ X2 2.8 GHz, or better",
+        "Memoria: 2 GB RAM",
+        "Gráficos: NVIDIA® GeForce® GTX260, ATI Radeon HD 6790, or better · Monitor Resolution: 1024×768 or higher",
+        "DirectX: Version 9.0c",
+        "Red: Broadband Internet connection",
+        "Almacenamiento: 20 GB de espacio disponible",
+        "Sonido: DirectSound compatible (must support DirectX 9.0c or higher)"
+      ],
+      "recommended": [
+        "Procesador: Intel Core 2 Quad a 2,7 GHz o AMD Phenom II X4 a 3 GHz",
+        "Gráficos: GeForce GTX 560 o Radeon HD 6950"
+      ]
+    }
+  },
+  "resident-evil-0": {
+    "steamAppId": 339340,
+    "steamTitle": "Resident Evil 0",
+    "source": "https://store.steampowered.com/app/339340/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=339340",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339340/header.jpg?t=1768953920",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339340/ss_828ec43ddc35054f07f86c26d3f7bce2a1a0a618.1920x1080.jpg?t=1768953920",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339340/ss_d5a3942f55ef3740038f47b3cba060d8f7c30796.1920x1080.jpg?t=1768953920",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339340/ss_d5a3942f55ef3740038f47b3cba060d8f7c30796.600x338.jpg?t=1768953920"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339340/ss_b0199743726c2c5a2ce61069dce8e106a80add04.1920x1080.jpg?t=1768953920",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339340/ss_b0199743726c2c5a2ce61069dce8e106a80add04.600x338.jpg?t=1768953920"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339340/ss_07f1cd2e785c0fc107727d7d3a87c6bfa8a2a14f.1920x1080.jpg?t=1768953920",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339340/ss_07f1cd2e785c0fc107727d7d3a87c6bfa8a2a14f.600x338.jpg?t=1768953920"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339340/ss_118273fd3c8aec4e98fc90e257cc01e30a133687.1920x1080.jpg?t=1768953920",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339340/ss_118273fd3c8aec4e98fc90e257cc01e30a133687.600x338.jpg?t=1768953920"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339340/ss_fdcfae4e8f5205673ce70b04c50890a3efe0bc95.1920x1080.jpg?t=1768953920",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339340/ss_fdcfae4e8f5205673ce70b04c50890a3efe0bc95.600x338.jpg?t=1768953920"
+      }
+    ],
+    "developer": "CAPCOM Co., Ltd.",
+    "publisher": "CAPCOM Co., Ltd.",
+    "releaseDate": "2016-01-19",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": false
+      },
+      {
+        "name": "Italian",
+        "audio": false
+      },
+      {
+        "name": "German",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": false
+      },
+      {
+        "name": "Japanese",
+        "audio": false
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": false
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador"
+    ],
+    "controller": "Completa",
+    "requirements": {
+      "minimum": [
+        "Sistema: Windows®10",
+        "Procesador: Intel® Core™ 2 Duo 2.4 GHz, or better",
+        "Memoria: 2 GB RAM",
+        "Gráficos: NVIDIA® GeForce® GTX260, or better",
+        "DirectX: Version 9.0c",
+        "Red: Broadband Internet connection",
+        "Almacenamiento: 13 GB de espacio disponible",
+        "Sonido: DirectSound compatible (must support DirectX 9.0c or higher)"
+      ],
+      "recommended": [
+        "Sistema: Windows®10 / Windows®11",
+        "Procesador: Intel® Core™ 2 Quad 2.7 GHz / Intel® Core™ i7-9700 3.0GHz, or better",
+        "Memoria: 4 GB RAM",
+        "Gráficos: NVIDIA® GeForce® GTX 560 / NVIDIA GeForce® RTX 3060, or better",
+        "DirectX: Version 9.0c",
+        "Red: Broadband Internet connection",
+        "Almacenamiento: 13 GB de espacio disponible",
+        "Sonido: DirectSound compatible (must support DirectX 9.0c or higher)"
+      ]
+    }
+  },
+  "resident-evil-2-remake": {
+    "steamAppId": 883710,
+    "steamTitle": "Resident Evil 2",
+    "source": "https://store.steampowered.com/app/883710/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=883710",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/header.jpg?t=1779433152",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_2a5d36713b40b27d1b8ed68ddcbf408af76ec1a1.1920x1080.jpg?t=1779433152",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_1392581cd29817e44099cf05416b70ffb159c58b.1920x1080.jpg?t=1779433152",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_1392581cd29817e44099cf05416b70ffb159c58b.600x338.jpg?t=1779433152"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_153bd5afa0b45e74b0242a3805dc29aab9f1685e.1920x1080.jpg?t=1779433152",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_153bd5afa0b45e74b0242a3805dc29aab9f1685e.600x338.jpg?t=1779433152"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_cb998634747b70bbcf2dba34a2aef34808d039bf.1920x1080.jpg?t=1779433152",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_cb998634747b70bbcf2dba34a2aef34808d039bf.600x338.jpg?t=1779433152"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_cd289d2e809b3fcb236a4f193a43a16787c6bc87.1920x1080.jpg?t=1779433152",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_cd289d2e809b3fcb236a4f193a43a16787c6bc87.600x338.jpg?t=1779433152"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_bfbd61cde09efcfa36f6bc0b976b1ce5fda77bfe.1920x1080.jpg?t=1779433152",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_bfbd61cde09efcfa36f6bc0b976b1ce5fda77bfe.600x338.jpg?t=1779433152"
+      }
+    ],
+    "developer": "CAPCOM Co., Ltd.",
+    "publisher": "CAPCOM Co., Ltd.",
+    "releaseDate": "2019-01-24",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": true
+      },
+      {
+        "name": "Italian",
+        "audio": true
+      },
+      {
+        "name": "German",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": true
+      },
+      {
+        "name": "Polish",
+        "audio": false
+      },
+      {
+        "name": "Russian",
+        "audio": false
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": true
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      },
+      {
+        "name": "Japanese",
+        "audio": true
+      },
+      {
+        "name": "Korean",
+        "audio": false
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": false
+      },
+      {
+        "name": "Arabic",
+        "audio": false
+      },
+      {
+        "name": "Thai",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Latin America",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador"
+    ],
+    "controller": "Completa",
+    "requirements": {
+      "minimum": [
+        "Sistema: WINDOWS® 10 (64-BIT Required)",
+        "Procesador: Intel® Core™ i5-4460 or AMD FX™-6300 or better",
+        "Memoria: 8 GB RAM",
+        "Gráficos: NVIDIA® GeForce® GTX 960 or AMD Radeon™ RX 460",
+        "DirectX: Version 12",
+        "Almacenamiento: 26 GB de espacio disponible"
+      ],
+      "recommended": [
+        "Sistema: WINDOWS® 10 (64-BIT Required)",
+        "Procesador: Intel® Core™ i7-3770 or AMD FX™-9590 or better",
+        "Memoria: 8 GB RAM",
+        "Gráficos: NVIDIA® GeForce® GTX 1060 or AMD Radeon™ RX 480 with 3GB VRAM",
+        "DirectX: Version 12",
+        "Almacenamiento: 26 GB de espacio disponible"
+      ]
+    }
+  },
+  "resident-evil-4-remake": {
+    "steamAppId": 2050650,
+    "steamTitle": "Resident Evil 4",
+    "source": "https://store.steampowered.com/app/2050650/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=2050650",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg?t=1772502922",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_0554b945aafc847d55f780f7968de00aafa968a3.1920x1080.jpg?t=1772502922",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_59d1b19964cc532213df92c8287b75a0bffeb33c.1920x1080.jpg?t=1772502922",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_59d1b19964cc532213df92c8287b75a0bffeb33c.600x338.jpg?t=1772502922"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_ab807f8ad9e968a620777caf483cb6020367b9ee.1920x1080.jpg?t=1772502922",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_ab807f8ad9e968a620777caf483cb6020367b9ee.600x338.jpg?t=1772502922"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_0442f7fb4327d79802c2db8ea8d23d228a28d896.1920x1080.jpg?t=1772502922",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_0442f7fb4327d79802c2db8ea8d23d228a28d896.600x338.jpg?t=1772502922"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_69810f4cd155912fdfdd21da70181df7d454c874.1920x1080.jpg?t=1772502922",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_69810f4cd155912fdfdd21da70181df7d454c874.600x338.jpg?t=1772502922"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_0596bac955340495562f3ff2538756ebd9a7f073.1920x1080.jpg?t=1772502922",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_0596bac955340495562f3ff2538756ebd9a7f073.600x338.jpg?t=1772502922"
+      }
+    ],
+    "developer": "CAPCOM Co., Ltd.",
+    "publisher": "CAPCOM Co., Ltd.",
+    "releaseDate": "2023-03-23",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": true
+      },
+      {
+        "name": "Italian",
+        "audio": true
+      },
+      {
+        "name": "German",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": true
+      },
+      {
+        "name": "Arabic",
+        "audio": false
+      },
+      {
+        "name": "Japanese",
+        "audio": true
+      },
+      {
+        "name": "Korean",
+        "audio": false
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": true
+      },
+      {
+        "name": "Russian",
+        "audio": true
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": true
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Latin America",
+        "audio": true
+      },
+      {
+        "name": "Polish",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador"
+    ],
+    "controller": "Completa",
+    "requirements": {
+      "minimum": [
+        "Sistema: Windows 10 (64 bit)",
+        "Procesador: AMD Ryzen 3 1200 / Intel Core i5-7500",
+        "Memoria: 8 GB RAM",
+        "Gráficos: AMD Radeon RX 560 with 4GB VRAM / NVIDIA GeForce GTX 1050 Ti with 4GB VRAM",
+        "DirectX: Version 12",
+        "Red: Broadband Internet connection"
+      ],
+      "recommended": [
+        "Sistema: Windows 10 (64 bit)/Windows 11 (64 bit)",
+        "Procesador: AMD Ryzen 5 3600 / Intel Core i7 8700",
+        "Memoria: 16 GB RAM",
+        "Gráficos: AMD Radeon RX 5700 / NVIDIA GeForce GTX 1070",
+        "DirectX: Version 12",
+        "Red: Broadband Internet connection"
+      ]
+    }
+  },
+  "resident-evil-6": {
+    "steamAppId": 221040,
+    "steamTitle": "Resident Evil 6",
+    "source": "https://store.steampowered.com/app/221040/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=221040",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/header.jpg?t=1768960676",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/ss_1cb825264d03a32ff0171d371165de09041cd0eb.1920x1080.jpg?t=1768960676",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/ss_42cfd0ed6ef0bf03a28e48f1faf25c21777d6fa6.1920x1080.jpg?t=1768960676",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/ss_42cfd0ed6ef0bf03a28e48f1faf25c21777d6fa6.600x338.jpg?t=1768960676"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/ss_23c74c345e615e8296d03dc78f328e7a75f8d5d5.1920x1080.jpg?t=1768960676",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/ss_23c74c345e615e8296d03dc78f328e7a75f8d5d5.600x338.jpg?t=1768960676"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/ss_5908a7f8e9dec8385ad657025b1ac0873ed56443.1920x1080.jpg?t=1768960676",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/ss_5908a7f8e9dec8385ad657025b1ac0873ed56443.600x338.jpg?t=1768960676"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/ss_14d9261471fea1cf17a7874132c1c10bedf2d7f7.1920x1080.jpg?t=1768960676",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/ss_14d9261471fea1cf17a7874132c1c10bedf2d7f7.600x338.jpg?t=1768960676"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/ss_0a639c5912f2b359824cf80f35c7351b9e5ba984.1920x1080.jpg?t=1768960676",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/ss_0a639c5912f2b359824cf80f35c7351b9e5ba984.600x338.jpg?t=1768960676"
+      }
+    ],
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "releaseDate": "2013-03-22",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": true
+      },
+      {
+        "name": "German",
+        "audio": true
+      },
+      {
+        "name": "Italian",
+        "audio": true
+      },
+      {
+        "name": "Polish",
+        "audio": false
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": true
+      },
+      {
+        "name": "Russian",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador",
+      "Multijugador",
+      "Cooperativo",
+      "Pantalla compartida o dividida"
+    ],
+    "controller": "Parcial",
+    "requirements": {
+      "minimum": [
+        "Sistema:Windows®10",
+        "Procesador:: Intel® CoreTM2 Duo 2.4 Ghz or better, AMD AthlonTM X2 2.8 Ghz or better",
+        "Memoria:2 GB RAM",
+        "Gráficos:NVIDIA® GeForce® 8800GTS or better"
+      ],
+      "recommended": [
+        "Sistema:Windows®10",
+        "Procesador:Intel® CoreTM2 Quad 2.7 Ghz or better, AMD PhenomTM II X4 3 Ghz or better",
+        "Memoria:4 GB RAM",
+        "Gráficos:NVIDIA® GeForce® GTX 560 or better"
+      ]
+    }
+  },
+  "resident-evil-7": {
+    "steamAppId": 418370,
+    "steamTitle": "Resident Evil 7 Biohazard",
+    "source": "https://store.steampowered.com/app/418370/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=418370",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/header.jpg?t=1778464947",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_26cee827684c0b0ba39764add124c764979022d3.1920x1080.jpg?t=1778464947",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_d07fd9fca3644350782356667ce78d436c574680.1920x1080.jpg?t=1778464947",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_d07fd9fca3644350782356667ce78d436c574680.600x338.jpg?t=1778464947"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_93663d90ead22ac9481b7c75eaea57509cdf41cb.1920x1080.jpg?t=1778464947",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_93663d90ead22ac9481b7c75eaea57509cdf41cb.600x338.jpg?t=1778464947"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_4ba2efde83e86ad41dd962b6802c45029efbe75d.1920x1080.jpg?t=1778464947",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_4ba2efde83e86ad41dd962b6802c45029efbe75d.600x338.jpg?t=1778464947"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_48bece562e150aa557b7debda63af059ef5ca1be.1920x1080.jpg?t=1778464947",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_48bece562e150aa557b7debda63af059ef5ca1be.600x338.jpg?t=1778464947"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_4f42f8bb0c4eda5b0911a25a18b4812cb25d8e34.1920x1080.jpg?t=1778464947",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/ss_4f42f8bb0c4eda5b0911a25a18b4812cb25d8e34.600x338.jpg?t=1778464947"
+      }
+    ],
+    "developer": "CAPCOM Co., Ltd.",
+    "publisher": "CAPCOM Co., Ltd.",
+    "releaseDate": "2017-01-25",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": true
+      },
+      {
+        "name": "Italian",
+        "audio": true
+      },
+      {
+        "name": "German",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": true
+      },
+      {
+        "name": "Japanese",
+        "audio": true
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": false
+      },
+      {
+        "name": "Arabic",
+        "audio": false
+      },
+      {
+        "name": "Korean",
+        "audio": false
+      },
+      {
+        "name": "Russian",
+        "audio": false
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": false
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      },
+      {
+        "name": "Polish",
+        "audio": false
+      },
+      {
+        "name": "Thai",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Latin America",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador"
+    ],
+    "controller": "Completa",
+    "requirements": {
+      "minimum": [
+        "Sistema: WINDOWS® 10 (64-BIT Required)",
+        "Procesador: Intel® Core™ i5-4460, 2.70GHz or AMD FX™-6300 or better",
+        "Memoria: 8 GB RAM",
+        "Gráficos: NVIDIA® GeForce® GTX 960 or AMD Radeon™ RX 460",
+        "DirectX: Version 12",
+        "Almacenamiento: 24 GB de espacio disponible",
+        "Sonido: DirectSound compatible (must support DirectX® 9.0c or higher)"
+      ],
+      "recommended": [
+        "Sistema: WINDOWS® 10 (64-BIT Required) / Windows 11 (64-BIT Required)",
+        "Procesador: Intel® Core™ i7 3770 3.4GHz or AMD equivalent or better",
+        "Memoria: 8 GB RAM",
+        "Gráficos: NVIDIA® GeForce® GTX 1060 with 3GB VRAM",
+        "DirectX: Version 12",
+        "Almacenamiento: 24 GB de espacio disponible",
+        "Sonido: DirectSound compatible (must support DirectX® 9.0c or higher)"
+      ]
+    }
+  },
+  "resident-evil-village": {
+    "steamAppId": 1196590,
+    "steamTitle": "Resident Evil Village",
+    "source": "https://store.steampowered.com/app/1196590/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=1196590",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/header.jpg?t=1776927117",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_d296efbc9a5d87bf20b2ea19134f35ba203ae813.1920x1080.jpg?t=1776927117",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_d25704b01be292d1337df4fea0fba2aab322b58a.1920x1080.jpg?t=1776927117",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_d25704b01be292d1337df4fea0fba2aab322b58a.600x338.jpg?t=1776927117"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_8113ec993ec474055c4cdce5ee86f91f7cf6663f.1920x1080.jpg?t=1776927117",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_8113ec993ec474055c4cdce5ee86f91f7cf6663f.600x338.jpg?t=1776927117"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_50283e6df9d2f3f24ff4a1a36a94ae307e21cee8.1920x1080.jpg?t=1776927117",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_50283e6df9d2f3f24ff4a1a36a94ae307e21cee8.600x338.jpg?t=1776927117"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_363d9c05ee0a974b766938610a3352e7a89b9c92.1920x1080.jpg?t=1776927117",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_363d9c05ee0a974b766938610a3352e7a89b9c92.600x338.jpg?t=1776927117"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_e2bdaa9a0eeae714b3ad3ba49c9ae83a3930f08e.1920x1080.jpg?t=1776927117",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_e2bdaa9a0eeae714b3ad3ba49c9ae83a3930f08e.600x338.jpg?t=1776927117"
+      }
+    ],
+    "developer": "CAPCOM Co., Ltd.",
+    "publisher": "CAPCOM Co., Ltd.",
+    "releaseDate": "2021-05-06",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": true
+      },
+      {
+        "name": "Italian",
+        "audio": true
+      },
+      {
+        "name": "German",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": true
+      },
+      {
+        "name": "Japanese",
+        "audio": true
+      },
+      {
+        "name": "Korean",
+        "audio": false
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": true
+      },
+      {
+        "name": "Russian",
+        "audio": true
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": true
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      },
+      {
+        "name": "Arabic",
+        "audio": false
+      },
+      {
+        "name": "Thai",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Latin America",
+        "audio": true
+      },
+      {
+        "name": "Polish",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador"
+    ],
+    "controller": "Completa",
+    "requirements": {
+      "minimum": [
+        "Sistema: Windows 10 (64 bit)",
+        "Procesador: AMD Ryzen 3 1200 ／ Intel Core i5-7500",
+        "Memoria: 8 GB RAM",
+        "Gráficos: AMD Radeon RX 560 with 4GB VRAM ／ NVIDIA GeForce GTX 1050 Ti with 4GB VRAM",
+        "DirectX: Version 12"
+      ],
+      "recommended": [
+        "Sistema: Windows 10 (64 bit)/Windows 11 (64 bit)",
+        "Procesador: AMD Ryzen 5 3600 ／ Intel Core i7 8700",
+        "Memoria: 16 GB RAM",
+        "Gráficos: AMD Radeon RX 5700 ／ NVIDIA GeForce GTX 1070",
+        "DirectX: Version 12"
+      ]
+    }
+  },
+  "resident-evil-4-2005": {
+    "steamAppId": 254700,
+    "steamTitle": "Resident Evil 4 (2005)",
+    "source": "https://store.steampowered.com/app/254700/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=254700",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/header.jpg?t=1768960618",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_9ba3d77ccfd65c19aef0e8505acbe871c1b1b2c0.1920x1080.jpg?t=1768960618",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_c357417228e56321988362e8bda271b58a840277.1920x1080.jpg?t=1768960618",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_c357417228e56321988362e8bda271b58a840277.600x338.jpg?t=1768960618"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_967184a307f57c18fbe140c23eaf137ba26b5282.1920x1080.jpg?t=1768960618",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_967184a307f57c18fbe140c23eaf137ba26b5282.600x338.jpg?t=1768960618"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_82e7509b972bd648bce288c714973a5c3c02ce0b.1920x1080.jpg?t=1768960618",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_82e7509b972bd648bce288c714973a5c3c02ce0b.600x338.jpg?t=1768960618"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_a135a701db01338704482c144e0b8d601b489571.1920x1080.jpg?t=1768960618",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_a135a701db01338704482c144e0b8d601b489571.600x338.jpg?t=1768960618"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_f38fd0468a6bafa40e2b044f5ddd280763353be9.1920x1080.jpg?t=1768960618",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_f38fd0468a6bafa40e2b044f5ddd280763353be9.600x338.jpg?t=1768960618"
+      }
+    ],
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "releaseDate": "2014-02-27",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": false
+      },
+      {
+        "name": "German",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": false
+      },
+      {
+        "name": "Italian",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador"
+    ],
+    "controller": "Completa",
+    "requirements": {
+      "minimum": [
+        "Sistema: Windows® 10",
+        "Procesador: Intel® Core™ 2 Duo 2.4 Ghz or better, AMD Athlon™ X2 2.8 Ghz or better",
+        "Memoria: 2 GB RAM",
+        "Gráficos: NVIDIA® GeForce® 8800GTS or better, ATI Radeon™ HD 4850 or better",
+        "DirectX: Version 9.0c",
+        "Almacenamiento: 15 GB de espacio disponible",
+        "Sonido: Standard audio device"
+      ],
+      "recommended": [
+        "Sistema: Windows® 10",
+        "Procesador: Intel® Core™ 2 Quad 2.7 Ghz or better, AMD Phenom™ II X4 3 Ghz or better",
+        "Memoria: 4 GB RAM",
+        "Gráficos: NVIDIA® GeForce® GTX 560 or better",
+        "DirectX: Version 9.0c",
+        "Almacenamiento: 15 GB de espacio disponible"
+      ]
+    }
+  },
+  "resident-evil-revelations": {
+    "steamAppId": 222480,
+    "steamTitle": "Resident Evil Revelations",
+    "source": "https://store.steampowered.com/app/222480/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=222480",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222480/header.jpg?t=1769125357",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222480/ss_783382c8f0bd956e7cf46982f39f6b497894fa2c.1920x1080.jpg?t=1769125357",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222480/ss_fd5cce21ff888076c2fae31ffa5b2b35ab166dc9.1920x1080.jpg?t=1769125357",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222480/ss_fd5cce21ff888076c2fae31ffa5b2b35ab166dc9.600x338.jpg?t=1769125357"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222480/ss_55d1aff65fb1cf6437b741e2fd353a0082e717c6.1920x1080.jpg?t=1769125357",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222480/ss_55d1aff65fb1cf6437b741e2fd353a0082e717c6.600x338.jpg?t=1769125357"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222480/ss_b1cb1ecf3721f31660a9a6dac9f9b66426ddbada.1920x1080.jpg?t=1769125357",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222480/ss_b1cb1ecf3721f31660a9a6dac9f9b66426ddbada.600x338.jpg?t=1769125357"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222480/ss_da0c1f14ab42c43a96ae017c6a41466d89138674.1920x1080.jpg?t=1769125357",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222480/ss_da0c1f14ab42c43a96ae017c6a41466d89138674.600x338.jpg?t=1769125357"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222480/ss_d5035406dd0a8e9ee403d944562d7030c8060c80.1920x1080.jpg?t=1769125357",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222480/ss_d5035406dd0a8e9ee403d944562d7030c8060c80.600x338.jpg?t=1769125357"
+      }
+    ],
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "releaseDate": "2013-05-22",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "German",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": true
+      },
+      {
+        "name": "Italian",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": true
+      },
+      {
+        "name": "Russian",
+        "audio": false
+      },
+      {
+        "name": "Japanese",
+        "audio": true
+      },
+      {
+        "name": "Portuguese - Portugal",
+        "audio": false
+      },
+      {
+        "name": "Polish",
+        "audio": false
+      },
+      {
+        "name": "Dutch",
+        "audio": false
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": false
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": false
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador",
+      "Multijugador",
+      "Cooperativo"
+    ],
+    "controller": "Completa",
+    "requirements": {
+      "minimum": [
+        "Sistema:Windows®10",
+        "Procesador:Intel® Core™ 2 Duo 2.4Ghz or better, AMD Athlon™ X2 2.8 Ghz or better",
+        "Memoria:2 GB RAM",
+        "Gráficos:NVIDIA® GeForce® 8800GTS or better, ATI Radeon™ HD3850 or better"
+      ],
+      "recommended": [
+        "Sistema:Windows®10",
+        "Procesador:Intel® Core™ 2 Quad 2.7 Ghz or better, AMD Phenom™ II X4 3 Ghz or better",
+        "Memoria:4 GB RAM",
+        "Gráficos:NVIDIA® GeForce® GTX 560 or better, ATI Radeon™ HD6950 or better"
+      ]
+    }
+  },
+  "resident-evil-revelations-2": {
+    "steamAppId": 287290,
+    "steamTitle": "Resident Evil Revelations 2",
+    "source": "https://store.steampowered.com/app/287290/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=287290",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287290/header.jpg?t=1769125412",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287290/ss_54584a43e120f9a24b19e6bba52bf3b9a126ee5e.1920x1080.jpg?t=1769125412",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287290/ss_bb0414dcd697a834a5f5187376c4ab0eff22d77c.1920x1080.jpg?t=1769125412",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287290/ss_bb0414dcd697a834a5f5187376c4ab0eff22d77c.600x338.jpg?t=1769125412"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287290/ss_93b6fcbb5eeb239f61ed344996210cbaa08923d3.1920x1080.jpg?t=1769125412",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287290/ss_93b6fcbb5eeb239f61ed344996210cbaa08923d3.600x338.jpg?t=1769125412"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287290/ss_2ba8c62586daf4cdd750aba8dc936cee01f2bef9.1920x1080.jpg?t=1769125412",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287290/ss_2ba8c62586daf4cdd750aba8dc936cee01f2bef9.600x338.jpg?t=1769125412"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287290/ss_4977dc5b787f0818b06d1f3589858dce1ad358eb.1920x1080.jpg?t=1769125412",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287290/ss_4977dc5b787f0818b06d1f3589858dce1ad358eb.600x338.jpg?t=1769125412"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287290/ss_f3795ac56d5cf1c44fa6dd24472ed02ff2090e88.1920x1080.jpg?t=1769125412",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287290/ss_f3795ac56d5cf1c44fa6dd24472ed02ff2090e88.600x338.jpg?t=1769125412"
+      }
+    ],
+    "developer": "CAPCOM Co., Ltd.",
+    "publisher": "CAPCOM Co., Ltd.",
+    "releaseDate": "2015-02-24",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": true
+      },
+      {
+        "name": "Italian",
+        "audio": true
+      },
+      {
+        "name": "German",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": true
+      },
+      {
+        "name": "Japanese",
+        "audio": true
+      },
+      {
+        "name": "Korean",
+        "audio": false
+      },
+      {
+        "name": "Polish",
+        "audio": false
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": false
+      },
+      {
+        "name": "Russian",
+        "audio": false
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador",
+      "Multijugador",
+      "Cooperativo",
+      "Cooperativo en línea",
+      "Cooperativo local"
+    ],
+    "controller": "Completa",
+    "requirements": {
+      "minimum": [
+        "Sistema: Windows® 10",
+        "Procesador: Intel® Core™ 2 Duo E6700, AMD Athlon X2 2.8 GHz",
+        "Memoria: 2 GB RAM",
+        "Gráficos: NVIDIA® GeForce® 8800 GTS, AMD Radeon HD 3850",
+        "DirectX: Version 9.0c",
+        "Red: Broadband Internet connection",
+        "Almacenamiento: 23 GB de espacio disponible",
+        "Sonido: DirectSound Support (DirectX® 9.0c)"
+      ],
+      "recommended": [
+        "Sistema: Windows® 10",
+        "Procesador: Intel® Core™ 2 Quad 2.7 GHz, AMD Phenom™ II X4 3.0 GHz",
+        "Memoria: 4 GB RAM",
+        "Gráficos: NVIDIA® GeForce® GTX 560, AMD Radeon HD 6950",
+        "DirectX: Version 9.0c",
+        "Red: Broadband Internet connection",
+        "Almacenamiento: 23 GB de espacio disponible",
+        "Sonido: DirectSound Support (DirectX® 9.0c)"
+      ]
+    }
+  },
+  "red-dead-redemption-2": {
+    "steamAppId": 1174180,
+    "steamTitle": "Red Dead Redemption 2",
+    "source": "https://store.steampowered.com/app/1174180/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=1174180",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.1920x1080.jpg?t=1759502961",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.1920x1080.jpg?t=1759502961",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.600x338.jpg?t=1759502961"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_bac60bacbf5da8945103648c08d27d5e202444ca.1920x1080.jpg?t=1759502961",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_bac60bacbf5da8945103648c08d27d5e202444ca.600x338.jpg?t=1759502961"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_668dafe477743f8b50b818d5bbfcec669e9ba93e.1920x1080.jpg?t=1759502961",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_668dafe477743f8b50b818d5bbfcec669e9ba93e.600x338.jpg?t=1759502961"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_4ce07ae360b166f0f650e9a895a3b4b7bf15e34f.1920x1080.jpg?t=1759502961",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_4ce07ae360b166f0f650e9a895a3b4b7bf15e34f.600x338.jpg?t=1759502961"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_d1a8f5a69155c3186c65d1da90491fcfd43663d9.1920x1080.jpg?t=1759502961",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_d1a8f5a69155c3186c65d1da90491fcfd43663d9.600x338.jpg?t=1759502961"
+      }
+    ],
+    "developer": "Rockstar Games",
+    "publisher": "Rockstar Games",
+    "releaseDate": "2019-12-05",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": false
+      },
+      {
+        "name": "Italian",
+        "audio": false
+      },
+      {
+        "name": "German",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": false
+      },
+      {
+        "name": "Japanese",
+        "audio": false
+      },
+      {
+        "name": "Korean",
+        "audio": false
+      },
+      {
+        "name": "Polish",
+        "audio": false
+      },
+      {
+        "name": "Russian",
+        "audio": false
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Latin America",
+        "audio": false
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador",
+      "Multijugador",
+      "PvP",
+      "PvP en línea",
+      "Cooperativo",
+      "Cooperativo en línea"
+    ],
+    "controller": "Parcial",
+    "requirements": {
+      "minimum": [
+        "Sistema: Windows 10 - 64-bit",
+        "Procesador: Intel® Core™ i5-2500K / AMD FX-6300",
+        "Memoria: 8 GB RAM",
+        "Gráficos: Nvidia GeForce GTX 770 2GB / AMD Radeon R9 280 3GB",
+        "Red: Broadband Internet connection",
+        "Almacenamiento: 150 GB de espacio disponible",
+        "Sonido: Direct X Compatible"
+      ],
+      "recommended": [
+        "Sistema: Windows 10 - 64-bit",
+        "Procesador: Intel® Core™ i7-4770K / AMD Ryzen 5 1500X",
+        "Memoria: 12 GB RAM",
+        "Gráficos: Nvidia GeForce GTX 1060 6GB / AMD Radeon RX 480 4GB",
+        "Red: Broadband Internet connection",
+        "Almacenamiento: 150 GB de espacio disponible",
+        "Sonido: Direct X Compatible"
+      ]
+    }
+  },
+  "grand-theft-auto-v": {
+    "steamAppId": 271590,
+    "steamTitle": "Grand Theft Auto V Legacy",
+    "source": "https://store.steampowered.com/app/271590/",
+    "metadataSource": "https://support.rockstargames.com/articles/lMQXeP2Z1mN3g9oZiBZFR/grand-theft-auto-v-pc-system-requirements",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg?t=1765387725",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": false
+      },
+      {
+        "name": "Italian",
+        "audio": false
+      },
+      {
+        "name": "German",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": false
+      },
+      {
+        "name": "Korean",
+        "audio": false
+      },
+      {
+        "name": "Polish",
+        "audio": false
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": false
+      },
+      {
+        "name": "Russian",
+        "audio": false
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      },
+      {
+        "name": "Japanese",
+        "audio": false
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Latin America",
+        "audio": false
+      }
+    ],
+    "controller": "Completa",
+    "developer": "Rockstar North",
+    "publisher": "Rockstar Games",
+    "releaseDate": "2015-04-14",
+    "modes": [
+      "Un jugador",
+      "PvP en línea",
+      "Cooperativo en línea"
+    ],
+    "banner": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/271590/library_hero.jpg",
+    "requirements": {
+      "minimum": [
+        "Sistema: Windows 10 de 64 bits",
+        "Procesador: Core 2 Quad Q6600 o Phenom 9850",
+        "Memoria: 4 GB",
+        "Gráficos: GeForce 9800 GT o Radeon HD 4870 con 1 GB de VRAM",
+        "Almacenamiento: HDD de 125 GB"
+      ],
+      "recommended": [
+        "Sistema: Windows 10 de 64 bits",
+        "Procesador: Core i5-3470 o AMD FX-8350",
+        "Memoria: 8 GB",
+        "Gráficos: GeForce GTX 660 o Radeon HD 7870 con 2 GB de VRAM",
+        "Almacenamiento: HDD de 125 GB"
+      ]
+    }
+  },
+  "cyberpunk-2077": {
+    "steamAppId": 1091500,
+    "steamTitle": "Cyberpunk 2077",
+    "source": "https://store.steampowered.com/app/1091500/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=1091500",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": true
+      },
+      {
+        "name": "Italian",
+        "audio": true
+      },
+      {
+        "name": "German",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": true
+      },
+      {
+        "name": "Arabic",
+        "audio": false
+      },
+      {
+        "name": "Czech",
+        "audio": false
+      },
+      {
+        "name": "Hungarian",
+        "audio": false
+      },
+      {
+        "name": "Japanese",
+        "audio": true
+      },
+      {
+        "name": "Korean",
+        "audio": true
+      },
+      {
+        "name": "Polish",
+        "audio": true
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": true
+      },
+      {
+        "name": "Russian",
+        "audio": true
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Latin America",
+        "audio": false
+      },
+      {
+        "name": "Thai",
+        "audio": false
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      },
+      {
+        "name": "Turkish",
+        "audio": false
+      },
+      {
+        "name": "Ukrainian",
+        "audio": false
+      }
+    ],
+    "controller": "Completa",
+    "developer": "CD PROJEKT RED",
+    "publisher": "CD PROJEKT RED",
+    "releaseDate": "2020-12-09",
+    "modes": [
+      "Un jugador"
+    ],
+    "requirements": {
+      "minimum": [
+        "Sistema: 64-bit Windows 10",
+        "Procesador: Core i7-6700 or Ryzen 5 1600",
+        "Memoria: 12 GB RAM",
+        "Gráficos: GeForce GTX 1060 6GB or Radeon RX 580 8GB or Arc A380",
+        "DirectX: Version 12",
+        "Almacenamiento: 70 GB de espacio disponible"
+      ],
+      "recommended": [
+        "Sistema: 64-bit Windows 10",
+        "Procesador: Core i7-12700 or Ryzen 7 7800X3D",
+        "Memoria: 16 GB RAM",
+        "Gráficos: GeForce RTX 2060 SUPER or Radeon RX 5700 XT or Arc A770",
+        "DirectX: Version 12",
+        "Almacenamiento: 70 GB de espacio disponible"
+      ]
+    },
+    "mediaSource": "https://store.epicgames.com/en-US/p/cyberpunk-2077",
+    "screenshots": [
+      {
+        "url": "https://cdn1.epicgames.com/spt-assets/0741a5496ea5492e8bba61e9087b32f7/EGS_Cyberpunk2077_CDPROJEKTRED_G1C_00-t3r84.jpg?h=720&quality=medium&resize=1&w=1280"
+      },
+      {
+        "url": "https://cdn1.epicgames.com/spt-assets/0741a5496ea5492e8bba61e9087b32f7/EGS_Cyberpunk2077_CDPROJEKTRED_G1C_02-1olzo.jpg?h=720&quality=medium&resize=1&w=1280"
+      },
+      {
+        "url": "https://cdn1.epicgames.com/spt-assets/0741a5496ea5492e8bba61e9087b32f7/EGS_Cyberpunk2077_CDPROJEKTRED_G1C_05-1nig0.jpg?h=720&quality=medium&resize=1&w=1280"
+      },
+      {
+        "url": "https://cdn1.epicgames.com/spt-assets/0741a5496ea5492e8bba61e9087b32f7/EGS_Cyberpunk2077_CDPROJEKTRED_G1C_08-zuawi.jpg?h=720&quality=medium&resize=1&w=1280"
+      }
+    ],
+    "banner": "https://cdn1.epicgames.com/spt-assets/0741a5496ea5492e8bba61e9087b32f7/EGS_Cyberpunk2077_CDPROJEKTRED_G1C_00-t3r84.jpg?h=720&quality=medium&resize=1&w=1280"
+  },
+  "the-witcher-3": {
+    "steamAppId": 292030,
+    "steamTitle": "The Witcher 3: Wild Hunt — Remastered",
+    "source": "https://store.steampowered.com/app/292030/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=292030",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/4b5b1ba5061b8a992cc69ac58b4245434edb4296/header.jpg?t=1797005586",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": true
+      },
+      {
+        "name": "Italian",
+        "audio": false
+      },
+      {
+        "name": "German",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": false
+      },
+      {
+        "name": "Arabic",
+        "audio": false
+      },
+      {
+        "name": "Czech",
+        "audio": false
+      },
+      {
+        "name": "Hungarian",
+        "audio": false
+      },
+      {
+        "name": "Japanese",
+        "audio": true
+      },
+      {
+        "name": "Korean",
+        "audio": true
+      },
+      {
+        "name": "Polish",
+        "audio": true
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": true
+      },
+      {
+        "name": "Russian",
+        "audio": true
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      },
+      {
+        "name": "Turkish",
+        "audio": false
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Latin America",
+        "audio": false
+      },
+      {
+        "name": "Ukrainian",
+        "audio": false
+      }
+    ],
+    "requirements": {
+      "minimum": [
+        "Sistema: 64-bit Windows 11",
+        "Procesador: Core i5-8400 / Ryzen 5 2600",
+        "Memoria: 12 GB RAM",
+        "Gráficos: GeForce GTX 1660 / Radeon RX 5500 XT 8GB / Arc A580",
+        "Almacenamiento: 60 SSD GB de espacio disponible"
+      ],
+      "recommended": [
+        "Sistema: 64-bit Windows 11",
+        "Procesador: Intel Core i7 8700K / AMD Ryzen 5 3600X",
+        "Memoria: 16 GB RAM",
+        "Gráficos: RTX 2060 Super / AMD Radeon RX 6600 XT / Intel Arc B580",
+        "Almacenamiento: 60 SSD GB de espacio disponible"
+      ]
+    },
+    "developer": "CD PROJEKT RED",
+    "publisher": "CD PROJEKT RED",
+    "releaseDate": "2015-05-18",
+    "modes": [
+      "Un jugador"
+    ],
+    "controller": "Completa",
+    "banner": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/library_hero.jpg"
+  },
+  "elden-ring": {
+    "steamAppId": 1245620,
+    "steamTitle": "ELDEN RING",
+    "source": "https://store.steampowered.com/app/1245620/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=1245620",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_b1b91299d7e4b94201ac840aa64de54d9f5cb7f3.1920x1080.jpg?t=1790290043",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_943bf6fe62352757d9070c1d33e50b92fe8539f1.1920x1080.jpg?t=1790290043",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_943bf6fe62352757d9070c1d33e50b92fe8539f1.600x338.jpg?t=1790290043"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_dcdac9e4b26ac0ee5248bfd2967d764fd00cdb42.1920x1080.jpg?t=1790290043",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_dcdac9e4b26ac0ee5248bfd2967d764fd00cdb42.600x338.jpg?t=1790290043"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_3c41384a24d86dddd58a8f61db77f9dc0bfda8b5.1920x1080.jpg?t=1790290043",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_3c41384a24d86dddd58a8f61db77f9dc0bfda8b5.600x338.jpg?t=1790290043"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_e0316c76f8197405c1312d072b84331dd735d60b.1920x1080.jpg?t=1790290043",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_e0316c76f8197405c1312d072b84331dd735d60b.600x338.jpg?t=1790290043"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_ef61b771ee6b269b1f0cb484233e07a0bfb5f81b.1920x1080.jpg?t=1790290043",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_ef61b771ee6b269b1f0cb484233e07a0bfb5f81b.600x338.jpg?t=1790290043"
+      }
+    ],
+    "developer": "FromSoftware, Inc.",
+    "publisher": "FromSoftware, Inc., Bandai Namco Entertainment",
+    "releaseDate": "2022-02-24",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": false
+      },
+      {
+        "name": "Italian",
+        "audio": false
+      },
+      {
+        "name": "German",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": false
+      },
+      {
+        "name": "Japanese",
+        "audio": false
+      },
+      {
+        "name": "Korean",
+        "audio": false
+      },
+      {
+        "name": "Polish",
+        "audio": false
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": false
+      },
+      {
+        "name": "Russian",
+        "audio": false
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Latin America",
+        "audio": false
+      },
+      {
+        "name": "Thai",
+        "audio": false
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      },
+      {
+        "name": "Arabic",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador",
+      "Multijugador",
+      "PvP",
+      "PvP en línea",
+      "Cooperativo",
+      "Cooperativo en línea"
+    ],
+    "controller": "Completa",
+    "requirements": {
+      "minimum": [
+        "Sistema: Windows 10",
+        "Procesador: INTEL CORE I5-8400 or AMD RYZEN 3 3300X",
+        "Memoria: 12 GB RAM",
+        "Gráficos: NVIDIA GEFORCE GTX 1060 3 GB or AMD RADEON RX 580 4 GB",
+        "DirectX: Version 12",
+        "Almacenamiento: 60 GB de espacio disponible",
+        "Sonido: Windows Compatible Audio Device"
+      ],
+      "recommended": [
+        "Sistema: Windows 10/11",
+        "Procesador: INTEL CORE I7-8700K or AMD RYZEN 5 3600X",
+        "Memoria: 16 GB RAM",
+        "Gráficos: NVIDIA GEFORCE GTX 1070 8 GB or AMD RADEON RX VEGA 56 8 GB",
+        "DirectX: Version 12",
+        "Almacenamiento: 60 GB de espacio disponible",
+        "Sonido: Windows Compatible Audio Device"
+      ]
+    }
+  },
+  "sekiro": {
+    "steamAppId": 814380,
+    "steamTitle": "Sekiro™: Shadows Die Twice - GOTY Edition",
+    "source": "https://store.steampowered.com/app/814380/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=814380",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.1920x1080.jpg?t=1762888662",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.1920x1080.jpg?t=1762888662",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.600x338.jpg?t=1762888662"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.1920x1080.jpg?t=1762888662",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.600x338.jpg?t=1762888662"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_15f0e9982621aed44900215ad283811af0779b1d.1920x1080.jpg?t=1762888662",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_15f0e9982621aed44900215ad283811af0779b1d.600x338.jpg?t=1762888662"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_1e6f5540866a5564d65df915c22fe1e57e336a6f.1920x1080.jpg?t=1762888662",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_1e6f5540866a5564d65df915c22fe1e57e336a6f.600x338.jpg?t=1762888662"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_3d6b38c382c0eafb02dc90d22f33fd292e4e5cf3.1920x1080.jpg?t=1762888662",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_3d6b38c382c0eafb02dc90d22f33fd292e4e5cf3.600x338.jpg?t=1762888662"
+      }
+    ],
+    "developer": "FromSoftware, Inc.",
+    "releaseDate": "2019-03-21",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": true
+      },
+      {
+        "name": "Italian",
+        "audio": true
+      },
+      {
+        "name": "German",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": true
+      },
+      {
+        "name": "Japanese",
+        "audio": true
+      },
+      {
+        "name": "Korean",
+        "audio": false
+      },
+      {
+        "name": "Polish",
+        "audio": false
+      },
+      {
+        "name": "Russian",
+        "audio": false
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": false
+      },
+      {
+        "name": "Thai",
+        "audio": false
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador"
+    ],
+    "controller": "Completa",
+    "requirements": {
+      "minimum": [
+        "Procesador: Intel Core i3-2100 | AMD FX-6300",
+        "Memoria: 4 GB RAM",
+        "Gráficos: NVIDIA GeForce GTX 760 | AMD Radeon HD 7950",
+        "DirectX: Version 11",
+        "Red: Broadband Internet connection",
+        "Almacenamiento: 25 GB de espacio disponible",
+        "Sonido: DirectX 11 Compatible"
+      ],
+      "recommended": [
+        "Procesador: Intel Core i5-2500K | AMD Ryzen 5 1400",
+        "Memoria: 8 GB RAM",
+        "Gráficos: NVIDIA GeForce GTX 970 | AMD Radeon RX 570",
+        "DirectX: Version 11",
+        "Red: Broadband Internet connection",
+        "Almacenamiento: 25 GB de espacio disponible",
+        "Sonido: DirectX 11 Compatible"
+      ]
+    }
+  },
+  "dark-souls-3": {
+    "steamAppId": 374320,
+    "steamTitle": "DARK SOULS™ III",
+    "source": "https://store.steampowered.com/app/374320/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=374320",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/header.jpg?t=1748630784",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_27397db724cfd5648655c1056ff5d184147a4c50.1920x1080.jpg?t=1748630784",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_5efd318b85a3917d1c6e717f4cb813b47547cd6f.1920x1080.jpg?t=1748630784",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_5efd318b85a3917d1c6e717f4cb813b47547cd6f.600x338.jpg?t=1748630784"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_1c0fa39091901496d77cf4cecfea4ffb056d6452.1920x1080.jpg?t=1748630784",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_1c0fa39091901496d77cf4cecfea4ffb056d6452.600x338.jpg?t=1748630784"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_1318a04ef11d87f38aebe6d47a96124f8f888ca8.1920x1080.jpg?t=1748630784",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_1318a04ef11d87f38aebe6d47a96124f8f888ca8.600x338.jpg?t=1748630784"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_61524dee9ebf72d462638f21adbbbea4c93d791d.1920x1080.jpg?t=1748630784",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_61524dee9ebf72d462638f21adbbbea4c93d791d.600x338.jpg?t=1748630784"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_fe1dc6761a9004aa39c2e6e62181593b7263edf9.1920x1080.jpg?t=1748630784",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_fe1dc6761a9004aa39c2e6e62181593b7263edf9.600x338.jpg?t=1748630784"
+      }
+    ],
+    "developer": "FromSoftware, Inc.",
+    "publisher": "FromSoftware, Inc., Bandai Namco Entertainment",
+    "releaseDate": "2016-04-11",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": false
+      },
+      {
+        "name": "Italian",
+        "audio": false
+      },
+      {
+        "name": "German",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": false
+      },
+      {
+        "name": "Polish",
+        "audio": false
+      },
+      {
+        "name": "Russian",
+        "audio": false
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": false
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": false
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      },
+      {
+        "name": "Japanese",
+        "audio": false
+      },
+      {
+        "name": "Korean",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador",
+      "Multijugador",
+      "Cooperativo"
+    ],
+    "controller": "Completa",
+    "requirements": {
+      "minimum": [
+        "Procesador: Intel Core i3-2100 / AMD® FX-6300",
+        "Memoria: 4 GB RAM",
+        "Gráficos: NVIDIA® GeForce GTX 750 Ti / ATI Radeon HD 7950",
+        "DirectX: Version 11",
+        "Red: Broadband Internet connection",
+        "Almacenamiento: 25 GB de espacio disponible",
+        "Sonido: DirectX 11 sound device"
+      ],
+      "recommended": [
+        "Procesador: Intel Core i7-3770 / AMD® FX-8350",
+        "Memoria: 8 GB RAM",
+        "Gráficos: NVIDIA® GeForce GTX 970 / ATI Radeon R9 series",
+        "DirectX: Version 11",
+        "Red: Broadband Internet connection",
+        "Almacenamiento: 25 GB de espacio disponible",
+        "Sonido: DirectX 11 sound device"
+      ]
+    }
+  },
+  "hogwarts-legacy": {
+    "steamAppId": 990080,
+    "steamTitle": "Hogwarts Legacy",
+    "source": "https://store.steampowered.com/app/990080/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=990080",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_725bf58485beb4aa37a3a69c1e2baa69bf3e4653.1920x1080.jpg?t=1790708992",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_725bf58485beb4aa37a3a69c1e2baa69bf3e4653.1920x1080.jpg?t=1790708992",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_725bf58485beb4aa37a3a69c1e2baa69bf3e4653.600x338.jpg?t=1790708992"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_df93b5e8a183f7232d68be94ae78920a90de1443.1920x1080.jpg?t=1790708992",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_df93b5e8a183f7232d68be94ae78920a90de1443.600x338.jpg?t=1790708992"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_94058497bf0f8fabdde17ee8d59bece609a60663.1920x1080.jpg?t=1790708992",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_94058497bf0f8fabdde17ee8d59bece609a60663.600x338.jpg?t=1790708992"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_8e08976236d29b1897769257ac3c64e9264792a5.1920x1080.jpg?t=1790708992",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_8e08976236d29b1897769257ac3c64e9264792a5.600x338.jpg?t=1790708992"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_d4930d675af053dc1e61a876a34fc003e85e261f.1920x1080.jpg?t=1790708992",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_d4930d675af053dc1e61a876a34fc003e85e261f.600x338.jpg?t=1790708992"
+      }
+    ],
+    "developer": "Avalanche Software",
+    "releaseDate": "2023-02-10",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": true
+      },
+      {
+        "name": "Italian",
+        "audio": true
+      },
+      {
+        "name": "German",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": true
+      },
+      {
+        "name": "Arabic",
+        "audio": false
+      },
+      {
+        "name": "Japanese",
+        "audio": true
+      },
+      {
+        "name": "Korean",
+        "audio": false
+      },
+      {
+        "name": "Polish",
+        "audio": false
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": true
+      },
+      {
+        "name": "Russian",
+        "audio": false
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Latin America",
+        "audio": true
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador"
+    ],
+    "controller": "Completa",
+    "requirements": {
+      "minimum": [
+        "Sistema: 64-bit Windows 10",
+        "Procesador: Intel Core i5-6600 (3.3Ghz) or AMD Ryzen 5 1400 (3.2Ghz)",
+        "Memoria: 16 GB RAM",
+        "Gráficos: NVIDIA GeForce GTX 960 4GB or AMD Radeon RX 470 4GB",
+        "DirectX: Version 12",
+        "Almacenamiento: 85 GB de espacio disponible"
+      ],
+      "recommended": [
+        "Sistema: 64-bit Windows 10",
+        "Procesador: Intel Core i7-8700 (3.2Ghz) or AMD Ryzen 5 3600 (3.6 Ghz)",
+        "Memoria: 16 GB RAM",
+        "Gráficos: NVIDIA GeForce 1080 Ti or AMD Radeon RX 5700 XT or INTEL Arc A770",
+        "DirectX: Version 12",
+        "Almacenamiento: 85 GB de espacio disponible"
+      ]
+    }
+  },
+  "spider-man-remastered": {
+    "steamAppId": 1817070,
+    "steamTitle": "Marvel’s Spider-Man Remastered",
+    "source": "https://store.steampowered.com/app/1817070/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=1817070",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_000ef57509c773d07a94c1b8c27a8f8966274d62.1920x1080.jpg?t=1787838689",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfe778bf6d66e952e4acd4e1f926f7615b609ddf.1920x1080.jpg?t=1787838689",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfe778bf6d66e952e4acd4e1f926f7615b609ddf.600x338.jpg?t=1787838689"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_427677cf78195df94702f0a963cd9eaeb9d8935a.1920x1080.jpg?t=1787838689",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_427677cf78195df94702f0a963cd9eaeb9d8935a.600x338.jpg?t=1787838689"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfba6f2477bfa42be69ddfdffbd421d3943d20bf.1920x1080.jpg?t=1787838689",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfba6f2477bfa42be69ddfdffbd421d3943d20bf.600x338.jpg?t=1787838689"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_5b5448df07bc74ba236f2c007fd0ec19cc1d22b6.1920x1080.jpg?t=1787838689",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_5b5448df07bc74ba236f2c007fd0ec19cc1d22b6.600x338.jpg?t=1787838689"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_ad14a7daa190cb150fbb070afc70bc64d66a5e2e.1920x1080.jpg?t=1787838689",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_ad14a7daa190cb150fbb070afc70bc64d66a5e2e.600x338.jpg?t=1787838689"
+      }
+    ],
+    "developer": "Insomniac Games, Nixxes Software",
+    "publisher": "PlayStation Publishing LLC",
+    "releaseDate": "2022-08-12",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": true
+      },
+      {
+        "name": "Italian",
+        "audio": true
+      },
+      {
+        "name": "German",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": true
+      },
+      {
+        "name": "Czech",
+        "audio": false
+      },
+      {
+        "name": "Danish",
+        "audio": false
+      },
+      {
+        "name": "Dutch",
+        "audio": false
+      },
+      {
+        "name": "Finnish",
+        "audio": false
+      },
+      {
+        "name": "Greek",
+        "audio": false
+      },
+      {
+        "name": "Hungarian",
+        "audio": false
+      },
+      {
+        "name": "Japanese",
+        "audio": true
+      },
+      {
+        "name": "Korean",
+        "audio": false
+      },
+      {
+        "name": "Norwegian",
+        "audio": false
+      },
+      {
+        "name": "Polish",
+        "audio": true
+      },
+      {
+        "name": "Portuguese - Portugal",
+        "audio": true
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": true
+      },
+      {
+        "name": "Russian",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Latin America",
+        "audio": true
+      },
+      {
+        "name": "Swedish",
+        "audio": false
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador"
+    ],
+    "controller": "Completa",
+    "requirements": {
+      "minimum": [
+        "Sistema: Windows 10 64-bit",
+        "Procesador: Intel Core i3-4160, 3.6 GHz or AMD equivalent",
+        "Memoria: 8 GB RAM",
+        "Gráficos: NVIDIA GTX 950 or AMD Radeon RX 470",
+        "DirectX: Version 12",
+        "Almacenamiento: 75 GB de espacio disponible"
+      ],
+      "recommended": [
+        "Sistema: Windows 10 64-bit",
+        "Procesador: Intel Core i5-4670, 3.4 Ghz or AMD Ryzen5 1600, 3.2 Ghz",
+        "Memoria: 16 GB RAM",
+        "Gráficos: NVIDIA GTX 1060 6GB or AMD Radeon RX 580 8GB",
+        "DirectX: Version 12",
+        "Almacenamiento: 75 GB de espacio disponible"
+      ]
+    }
+  },
+  "spider-man-miles-morales": {
+    "steamAppId": 1817190,
+    "steamTitle": "Marvel’s Spider-Man: Miles Morales",
+    "source": "https://store.steampowered.com/app/1817190/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=1817190",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/header.jpg?t=1787838710",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_971beba92204ad268878b23aa5288cc4f2118788.1920x1080.jpg?t=1787838710",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_a240e0c6f37569493ed749d9317718d8ce9f5d18.1920x1080.jpg?t=1787838710",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_a240e0c6f37569493ed749d9317718d8ce9f5d18.600x338.jpg?t=1787838710"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_02bb2ac97c3ce854344a537d9ed89c70ba45c3d3.1920x1080.jpg?t=1787838710",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_02bb2ac97c3ce854344a537d9ed89c70ba45c3d3.600x338.jpg?t=1787838710"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_616a0e2ab905281a483d99d0e1f07fc0749770d2.1920x1080.jpg?t=1787838710",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_616a0e2ab905281a483d99d0e1f07fc0749770d2.600x338.jpg?t=1787838710"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_1950c472438a5ccde0f9e7c112dceaddd7cd52f1.1920x1080.jpg?t=1787838710",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_1950c472438a5ccde0f9e7c112dceaddd7cd52f1.600x338.jpg?t=1787838710"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_4198c024c13b1477240cf043cd4f7867913f77e1.1920x1080.jpg?t=1787838710",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_4198c024c13b1477240cf043cd4f7867913f77e1.600x338.jpg?t=1787838710"
+      }
+    ],
+    "developer": "Insomniac Games, Nixxes Software",
+    "publisher": "PlayStation Publishing LLC",
+    "releaseDate": "2022-11-18",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": true
+      },
+      {
+        "name": "Italian",
+        "audio": true
+      },
+      {
+        "name": "German",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": true
+      },
+      {
+        "name": "Czech",
+        "audio": false
+      },
+      {
+        "name": "Danish",
+        "audio": false
+      },
+      {
+        "name": "Dutch",
+        "audio": false
+      },
+      {
+        "name": "Finnish",
+        "audio": false
+      },
+      {
+        "name": "Greek",
+        "audio": false
+      },
+      {
+        "name": "Hungarian",
+        "audio": false
+      },
+      {
+        "name": "Japanese",
+        "audio": true
+      },
+      {
+        "name": "Korean",
+        "audio": false
+      },
+      {
+        "name": "Norwegian",
+        "audio": false
+      },
+      {
+        "name": "Polish",
+        "audio": true
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": true
+      },
+      {
+        "name": "Portuguese - Portugal",
+        "audio": true
+      },
+      {
+        "name": "Russian",
+        "audio": true
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Latin America",
+        "audio": true
+      },
+      {
+        "name": "Swedish",
+        "audio": false
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador"
+    ],
+    "controller": "Completa",
+    "requirements": {
+      "minimum": [
+        "Sistema: Windows 10 64-bit 1909",
+        "Procesador: Intel Core i3-4160, 3.6 GHz or AMD equivalent",
+        "Memoria: 8 GB RAM",
+        "Gráficos: NVIDIA GTX 950 or AMD Radeon RX 470",
+        "DirectX: Version 12",
+        "Almacenamiento: 75 GB de espacio disponible"
+      ],
+      "recommended": [
+        "Sistema: Windows 10 64-bit 1909",
+        "Procesador: Intel Core i5-4670, 3.4 Ghz or AMD Ryzen 5 1600, 3.2 Ghz",
+        "Memoria: 16 GB RAM",
+        "Gráficos: NVIDIA GTX 1060 6GB or AMD Radeon RX 580 8GB",
+        "DirectX: Version 12",
+        "Almacenamiento: 75 GB de espacio disponible"
+      ]
+    }
+  },
+  "the-last-of-us-part-1": {
+    "steamAppId": 1888930,
+    "steamTitle": "The Last of Us™ Part I",
+    "source": "https://store.steampowered.com/app/1888930/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=1888930",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/header.jpg?t=1750959031",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_a80060b89b2c81121c2d7a3fc2a3b13ddc18a0a6.1920x1080.jpg?t=1750959031",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_3f1805ecddafacee7f61f87cb8e4624435a83ee3.1920x1080.jpg?t=1750959031",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_3f1805ecddafacee7f61f87cb8e4624435a83ee3.600x338.jpg?t=1750959031"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_89fffc2857dcae29dee2a09f1be33d745610e19d.1920x1080.jpg?t=1750959031",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_89fffc2857dcae29dee2a09f1be33d745610e19d.600x338.jpg?t=1750959031"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_8cd55ab975b2e47f4d4d9a0da4ae6948040ef807.1920x1080.jpg?t=1750959031",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_8cd55ab975b2e47f4d4d9a0da4ae6948040ef807.600x338.jpg?t=1750959031"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_f4829000d3677a9b5b2f234482a7deff12b31ac9.1920x1080.jpg?t=1750959031",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_f4829000d3677a9b5b2f234482a7deff12b31ac9.600x338.jpg?t=1750959031"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_3bed642215856b863799884f6f11671a1ef014d4.1920x1080.jpg?t=1750959031",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_3bed642215856b863799884f6f11671a1ef014d4.600x338.jpg?t=1750959031"
+      }
+    ],
+    "developer": "Naughty Dog LLC, Iron Galaxy Studios",
+    "publisher": "PlayStation Publishing LLC",
+    "releaseDate": "2023-03-28",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "Italian",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": true
+      },
+      {
+        "name": "Czech",
+        "audio": false
+      },
+      {
+        "name": "Dutch",
+        "audio": false
+      },
+      {
+        "name": "Greek",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": true
+      },
+      {
+        "name": "German",
+        "audio": true
+      },
+      {
+        "name": "Danish",
+        "audio": false
+      },
+      {
+        "name": "Finnish",
+        "audio": false
+      },
+      {
+        "name": "Hungarian",
+        "audio": false
+      },
+      {
+        "name": "Japanese",
+        "audio": true
+      },
+      {
+        "name": "Korean",
+        "audio": false
+      },
+      {
+        "name": "Norwegian",
+        "audio": false
+      },
+      {
+        "name": "Polish",
+        "audio": true
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": true
+      },
+      {
+        "name": "Portuguese - Portugal",
+        "audio": true
+      },
+      {
+        "name": "Russian",
+        "audio": true
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Latin America",
+        "audio": true
+      },
+      {
+        "name": "Swedish",
+        "audio": false
+      },
+      {
+        "name": "Thai",
+        "audio": false
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      },
+      {
+        "name": "Turkish",
+        "audio": true
+      },
+      {
+        "name": "Croatian",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador"
+    ],
+    "controller": "Completa",
+    "requirements": {
+      "minimum": [
+        "Sistema: Windows 10 (Version 1909 or Newer)",
+        "Procesador: AMD Ryzen 5 1500X, Intel Core i7-4770K",
+        "Memoria: 16 GB RAM",
+        "Gráficos: AMD Radeon RX 470 (4 GB), AMD Radeon RX 6500 XT (4 GB), NVIDIA GeForce GTX 970 (4 GB), NVIDIA GeForce GTX 1050 Ti (4 GB)",
+        "Almacenamiento: 100 GB de espacio disponible"
+      ],
+      "recommended": [
+        "Sistema: Windows 10 (Version 1909 or Newer)",
+        "Procesador: AMD Ryzen 5 3600X, Intel Core i7-8700",
+        "Memoria: 16 GB RAM",
+        "Gráficos: AMD Radeon RX 5700 XT (8 GB), AMD Radeon RX 6600 XT (8 GB), NVIDIA GeForce RTX 2070 SUPER (8 GB), NVIDIA GeForce RTX 3060 (8 GB)",
+        "Almacenamiento: 100 GB de espacio disponible"
+      ]
+    }
+  },
+  "days-gone": {
+    "steamAppId": 1259420,
+    "steamTitle": "Days Gone",
+    "source": "https://store.steampowered.com/app/1259420/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=1259420",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/header.jpg?t=1750947718",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_e7254729cc5f28ac6fc9622209812705b782fbb9.1920x1080.jpg?t=1750947718",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_8d958e566d5315463d099b21eae729d0f462caad.1920x1080.jpg?t=1750947718",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_8d958e566d5315463d099b21eae729d0f462caad.600x338.jpg?t=1750947718"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_4a1a39d5559909424ed36414070477a96c91e92c.1920x1080.jpg?t=1750947718",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_4a1a39d5559909424ed36414070477a96c91e92c.600x338.jpg?t=1750947718"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_364f3048399fcb95df5e878c708c94e934cd53d4.1920x1080.jpg?t=1750947718",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_364f3048399fcb95df5e878c708c94e934cd53d4.600x338.jpg?t=1750947718"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_80bbb5ea187cc422012f7a84e694f20f87a26862.1920x1080.jpg?t=1750947718",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_80bbb5ea187cc422012f7a84e694f20f87a26862.600x338.jpg?t=1750947718"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_a947f551335679fbffcbe64a3ffcb939429ed533.1920x1080.jpg?t=1750947718",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_a947f551335679fbffcbe64a3ffcb939429ed533.600x338.jpg?t=1750947718"
+      }
+    ],
+    "developer": "Bend Studio",
+    "publisher": "PlayStation Publishing LLC",
+    "releaseDate": "2021-05-17",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": true
+      },
+      {
+        "name": "Italian",
+        "audio": true
+      },
+      {
+        "name": "German",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": true
+      },
+      {
+        "name": "Korean",
+        "audio": false
+      },
+      {
+        "name": "Portuguese - Portugal",
+        "audio": true
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": true
+      },
+      {
+        "name": "Czech",
+        "audio": false
+      },
+      {
+        "name": "Danish",
+        "audio": false
+      },
+      {
+        "name": "Dutch",
+        "audio": false
+      },
+      {
+        "name": "Finnish",
+        "audio": false
+      },
+      {
+        "name": "Greek",
+        "audio": false
+      },
+      {
+        "name": "Hungarian",
+        "audio": false
+      },
+      {
+        "name": "Norwegian",
+        "audio": false
+      },
+      {
+        "name": "Polish",
+        "audio": true
+      },
+      {
+        "name": "Russian",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Latin America",
+        "audio": true
+      },
+      {
+        "name": "Swedish",
+        "audio": false
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      },
+      {
+        "name": "Turkish",
+        "audio": false
+      },
+      {
+        "name": "Japanese",
+        "audio": true
+      }
+    ],
+    "modes": [
+      "Un jugador"
+    ],
+    "controller": "Completa",
+    "requirements": {
+      "minimum": [
+        "Sistema: Windows 10 64-bits",
+        "Procesador: Intel Core i5-2500K@3.3GHz or AMD FX 6300@3.5GHz",
+        "Memoria: 8 GB RAM",
+        "Gráficos: Nvidia GeForce GTX 780 (3 GB) or AMD Radeon R9 290 (4 GB)",
+        "DirectX: Version 11",
+        "Almacenamiento: 70 GB de espacio disponible"
+      ],
+      "recommended": [
+        "Sistema: Windows 10 64-bits",
+        "Procesador: Intel Core i7-4770K@3.5GHz or Ryzen 5 1500X@3.5GHz",
+        "Memoria: 16 GB RAM",
+        "Gráficos: Nvidia GeForce GTX 1060 (6 GB) or AMD Radeon RX 580 (8 GB)",
+        "DirectX: Version 11",
+        "Almacenamiento: 70 GB de espacio disponible"
+      ]
+    }
+  },
+  "ghost-of-tsushima": {
+    "steamAppId": 2215430,
+    "steamTitle": "Ghost of Tsushima DIRECTOR'S CUT",
+    "source": "https://store.steampowered.com/app/2215430/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=2215430",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_b94e296457324be29466facc1fd93a91b6189a9b.1920x1080.jpg?t=1763409398",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_51eb1a47a41271abb0aa781de576f704d95b601b.1920x1080.jpg?t=1763409398",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_51eb1a47a41271abb0aa781de576f704d95b601b.600x338.jpg?t=1763409398"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_d60e16422fc1605181e0fedee3e2cfc1e02c750e.1920x1080.jpg?t=1763409398",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_d60e16422fc1605181e0fedee3e2cfc1e02c750e.600x338.jpg?t=1763409398"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_11409331d57966ef193d66ffcded569d02a4e034.1920x1080.jpg?t=1763409398",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_11409331d57966ef193d66ffcded569d02a4e034.600x338.jpg?t=1763409398"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_bd593bab36968778b95ed4a1a12ec82d2350d351.1920x1080.jpg?t=1763409398",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_bd593bab36968778b95ed4a1a12ec82d2350d351.600x338.jpg?t=1763409398"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_63cc7ea967bf808c73129792d9ae8e3fdb2962bf.1920x1080.jpg?t=1763409398",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_63cc7ea967bf808c73129792d9ae8e3fdb2962bf.600x338.jpg?t=1763409398"
+      }
+    ],
+    "developer": "Sucker Punch Productions, Nixxes Software",
+    "publisher": "PlayStation Publishing LLC",
+    "releaseDate": "2024-05-16",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": true
+      },
+      {
+        "name": "Italian",
+        "audio": true
+      },
+      {
+        "name": "German",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": true
+      },
+      {
+        "name": "Arabic",
+        "audio": false
+      },
+      {
+        "name": "Czech",
+        "audio": false
+      },
+      {
+        "name": "Danish",
+        "audio": false
+      },
+      {
+        "name": "Dutch",
+        "audio": false
+      },
+      {
+        "name": "Finnish",
+        "audio": false
+      },
+      {
+        "name": "Greek",
+        "audio": false
+      },
+      {
+        "name": "Hungarian",
+        "audio": false
+      },
+      {
+        "name": "Japanese",
+        "audio": true
+      },
+      {
+        "name": "Korean",
+        "audio": false
+      },
+      {
+        "name": "Norwegian",
+        "audio": false
+      },
+      {
+        "name": "Polish",
+        "audio": true
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": true
+      },
+      {
+        "name": "Portuguese - Portugal",
+        "audio": true
+      },
+      {
+        "name": "Russian",
+        "audio": true
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Latin America",
+        "audio": true
+      },
+      {
+        "name": "Swedish",
+        "audio": false
+      },
+      {
+        "name": "Thai",
+        "audio": false
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      },
+      {
+        "name": "Turkish",
+        "audio": false
+      },
+      {
+        "name": "Croatian",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador",
+      "Multijugador",
+      "PvP",
+      "PvP en línea",
+      "Cooperativo",
+      "Cooperativo en línea"
+    ],
+    "controller": "Completa",
+    "requirements": {
+      "minimum": [
+        "Sistema: Windows 10",
+        "Procesador: Intel Core i3-7100 or AMD Ryzen 3 1200",
+        "Memoria: 8 GB RAM",
+        "Gráficos: NVIDIA GeForce GTX 960 or AMD Radeon RX 5500 XT",
+        "Almacenamiento: 75 GB de espacio disponible"
+      ],
+      "recommended": [
+        "Sistema: Windows 10",
+        "Procesador: Intel Core i5-8600 or AMD Ryzen 5 3600",
+        "Memoria: 16 GB RAM",
+        "Gráficos: NVIDIA GeForce RTX 2060 or AMD Radeon RX 5600 XT",
+        "Almacenamiento: 75 GB de espacio disponible"
+      ]
+    }
+  },
+  "doom-eternal": {
+    "steamAppId": 782330,
+    "steamTitle": "DOOM Eternal",
+    "source": "https://store.steampowered.com/app/782330/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=782330",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/feaf8293bcd2d078422faa547bc0d707c08f606e/header.jpg?t=1783432602",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/ss_1fcebe3689c6a941257509a2ac4b2fdfb1344730.1920x1080.jpg?t=1783432602",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/ss_4f93a7c5003d49cb32f6c0c6e547452b284580a0.1920x1080.jpg?t=1783432602",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/ss_4f93a7c5003d49cb32f6c0c6e547452b284580a0.600x338.jpg?t=1783432602"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/ss_7e6a2148321c8024285e3924903d8897cac95358.1920x1080.jpg?t=1783432602",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/ss_7e6a2148321c8024285e3924903d8897cac95358.600x338.jpg?t=1783432602"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/ss_af3b43c4be0029b52ceefaf55ebe1918e2cb3471.1920x1080.jpg?t=1783432602",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/ss_af3b43c4be0029b52ceefaf55ebe1918e2cb3471.600x338.jpg?t=1783432602"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/ss_ebd31ded4723e991446ededa9e65c980f988567d.1920x1080.jpg?t=1783432602",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/ss_ebd31ded4723e991446ededa9e65c980f988567d.600x338.jpg?t=1783432602"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/ss_c836f889d696fa2b81d5fe9f20f75dd925c1b499.1920x1080.jpg?t=1783432602",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/ss_c836f889d696fa2b81d5fe9f20f75dd925c1b499.600x338.jpg?t=1783432602"
+      }
+    ],
+    "developer": "id Software",
+    "publisher": "Bethesda Softworks",
+    "releaseDate": "2020-03-19",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": true
+      },
+      {
+        "name": "Italian",
+        "audio": true
+      },
+      {
+        "name": "German",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": true
+      },
+      {
+        "name": "Japanese",
+        "audio": true
+      },
+      {
+        "name": "Korean",
+        "audio": false
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": true
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Latin America",
+        "audio": true
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      },
+      {
+        "name": "Polish",
+        "audio": true
+      },
+      {
+        "name": "Russian",
+        "audio": true
+      }
+    ],
+    "modes": [
+      "Un jugador",
+      "Multijugador",
+      "PvP",
+      "PvP en línea"
+    ],
+    "controller": "Parcial",
+    "requirements": {
+      "minimum": [
+        "Procesador: Intel Core i5 @ 3.3 GHz or better, or AMD Ryzen 3 @ 3.1 GHz or better",
+        "Memoria: 8 GB RAM",
+        "Gráficos: NVIDIA GeForce GTX 1050Ti (4GB), GTX 1060 (3GB), GTX 1650 (4GB) or AMD Radeon R9 280(3GB), AMD Radeon R9 290 (4GB), RX 470 (4GB)",
+        "Red: Broadband Internet connection",
+        "Almacenamiento: 80 GB de espacio disponible"
+      ],
+      "recommended": [
+        "Sistema: 64-bit Windows 10",
+        "Procesador: Intel Core i7-6700K or better, or AMD Ryzen 7 1800X or better",
+        "Memoria: 8 GB RAM",
+        "Gráficos: NVIDIA GeForce GTX 1060 (6GB), NVIDIA GeForce 970 (4GB), AMD RX 480 (8GB)",
+        "Red: Broadband Internet connection",
+        "Almacenamiento: 80 GB de espacio disponible"
+      ]
+    }
+  },
+  "metro-exodus": {
+    "steamAppId": 412020,
+    "steamTitle": "Metro Exodus",
+    "source": "https://store.steampowered.com/app/412020/",
+    "metadataSource": "https://store.steampowered.com/api/appdetails?appids=412020",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/header.jpg?t=1796835825",
+    "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_a142b2ad182bce7032a9a3d46216080feb76a3f6.1920x1080.jpg?t=1796835825",
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_f0297eacbfb4266f311a8cb4137e4ef8b7cdd00b.1920x1080.jpg?t=1796835825",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_f0297eacbfb4266f311a8cb4137e4ef8b7cdd00b.600x338.jpg?t=1796835825"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_bd875dbf865e70cda73a7cd6b132cadacfdb768b.1920x1080.jpg?t=1796835825",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_bd875dbf865e70cda73a7cd6b132cadacfdb768b.600x338.jpg?t=1796835825"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_7ef17676a804b0d646c38583ba0f68f33b3f3d9e.1920x1080.jpg?t=1796835825",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_7ef17676a804b0d646c38583ba0f68f33b3f3d9e.600x338.jpg?t=1796835825"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_23815433fdd4a63064da79222fdefb569eeafaba.1920x1080.jpg?t=1796835825",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_23815433fdd4a63064da79222fdefb569eeafaba.600x338.jpg?t=1796835825"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_4613c0b4d861ac5dbbac9a1e06a8abecfa3b34d5.1920x1080.jpg?t=1796835825",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_4613c0b4d861ac5dbbac9a1e06a8abecfa3b34d5.600x338.jpg?t=1796835825"
+      }
+    ],
+    "developer": "4A Games",
+    "publisher": "Deep Silver",
+    "releaseDate": "2019-02-15",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": true
+      },
+      {
+        "name": "Italian",
+        "audio": true
+      },
+      {
+        "name": "German",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": true
+      },
+      {
+        "name": "Czech",
+        "audio": false
+      },
+      {
+        "name": "Polish",
+        "audio": false
+      },
+      {
+        "name": "Portuguese - Brazil",
+        "audio": false
+      },
+      {
+        "name": "Russian",
+        "audio": true
+      },
+      {
+        "name": "Korean",
+        "audio": false
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": false
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      },
+      {
+        "name": "Ukrainian",
+        "audio": true
+      },
+      {
+        "name": "Japanese",
+        "audio": true
+      },
+      {
+        "name": "Spanish - Latin America",
+        "audio": false
+      }
+    ],
+    "modes": [
+      "Un jugador"
+    ],
+    "controller": "Completa",
+    "requirements": {
+      "minimum": [
+        "Procesador: Intel Core i5-4440 or equivalent",
+        "Memoria: 8 GB RAM",
+        "Gráficos: GeForce GTX 670 / GeForce GTX 1050 / AMD Radeon HD 7870",
+        "DirectX: Version 11",
+        "Almacenamiento: 59 GB de espacio disponible",
+        "Sonido: DirectX Compatible Sound Card"
+      ],
+      "recommended": [
+        "Sistema: Windows 10",
+        "Procesador: Intel Core i7-4770k or equivalent",
+        "Memoria: 8 GB RAM",
+        "Gráficos: GeForce GTX 1070 / GeForce RTX 2060 / AMD RX VEGA 56",
+        "DirectX: Version 12",
+        "Almacenamiento: 59 GB de espacio disponible",
+        "Sonido: DirectX Compatible Sound Card"
+      ]
+    },
+    "releaseSource": "https://store.epicgames.com/p/metro-exodus?lang=en-us"
+  },
+  "resident-evil-3-remake": {
+    "steamAppId": 952060,
+    "steamTitle": "Resident Evil 3",
+    "source": "https://store.steampowered.com/app/952060/",
+    "metadataSource": "https://store.steampowered.com/app/952060/Resident_Evil_3/?l=spanish",
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/952060/header.jpg?t=1790215956",
+    "developer": "CAPCOM Co., Ltd.",
+    "publisher": "CAPCOM Co., Ltd.",
+    "releaseDate": "2020-04-03",
+    "modes": [
+      "Un jugador"
+    ],
+    "controller": "Completa",
+    "languages": [
+      {
+        "name": "Español de España",
+        "audio": true
+      },
+      {
+        "name": "Inglés",
+        "audio": true
+      },
+      {
+        "name": "Francés",
+        "audio": true
+      },
+      {
+        "name": "Italiano",
+        "audio": true
+      },
+      {
+        "name": "Alemán",
+        "audio": true
+      },
+      {
+        "name": "Portugués de Brasil",
+        "audio": false
+      },
+      {
+        "name": "Polaco",
+        "audio": false
+      },
+      {
+        "name": "Ruso",
+        "audio": false
+      },
+      {
+        "name": "Chino simplificado",
+        "audio": true
+      },
+      {
+        "name": "Chino tradicional",
+        "audio": false
+      },
+      {
+        "name": "Japonés",
+        "audio": true
+      },
+      {
+        "name": "Coreano",
+        "audio": false
+      },
+      {
+        "name": "Árabe",
+        "audio": false
+      },
+      {
+        "name": "Tailandés",
+        "audio": false
+      },
+      {
+        "name": "Español de Hispanoamérica",
+        "audio": false
+      }
+    ],
+    "requirements": {
+      "minimum": [
+        "Sistema: Windows 10 de 64 bits",
+        "Procesador: Intel Core i5-4460 o AMD FX-6300",
+        "Memoria: 8 GB",
+        "Gráficos: NVIDIA GeForce GTX 960 o AMD Radeon RX 460",
+        "DirectX: 12",
+        "Almacenamiento: 45 GB"
+      ],
+      "recommended": [
+        "Sistema: Windows 10 de 64 bits o Windows 11",
+        "Procesador: Intel Core i7-3770 o AMD FX-9590",
+        "Memoria: 8 GB",
+        "Gráficos: NVIDIA GeForce GTX 1060 o AMD Radeon RX 480 con 3 GB de VRAM",
+        "DirectX: 12",
+        "Almacenamiento: 45 GB"
+      ]
+    },
+    "mediaSource": "https://news.xbox.com/en-us/2020/04/02/resident-evil-3-available-now-xbox/",
+    "banner": "https://xboxwire.thesourcemediaassets.com/sites/2/2019/12/RE3_wallpaper_1920x1080_A.jpg"
+  },
+  "resident-evil-5": {
+    "steamAppId": 21690,
+    "steamTitle": "Resident Evil 5",
+    "source": "https://store.steampowered.com/app/21690/",
+    "metadataSource": "https://store.steampowered.com/app/21690/Resident_Evil_5/?l=english&t=1253430000",
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/21690/header.jpg?t=1768960574",
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "releaseDate": "2009-09-15",
+    "modes": [
+      "Un jugador",
+      "Cooperativo"
+    ],
+    "controller": "Completa",
+    "languages": [
+      {
+        "name": "English",
+        "audio": true
+      },
+      {
+        "name": "French",
+        "audio": false
+      },
+      {
+        "name": "German",
+        "audio": false
+      },
+      {
+        "name": "Italian",
+        "audio": false
+      },
+      {
+        "name": "Japanese",
+        "audio": false
+      },
+      {
+        "name": "Spanish - Spain",
+        "audio": false
+      },
+      {
+        "name": "Czech",
+        "audio": false
+      },
+      {
+        "name": "Polish",
+        "audio": false
+      },
+      {
+        "name": "Russian",
+        "audio": false
+      },
+      {
+        "name": "Simplified Chinese",
+        "audio": false
+      },
+      {
+        "name": "Traditional Chinese",
+        "audio": false
+      }
+    ],
+    "requirements": {
+      "minimum": [
+        "Sistema: Windows 10",
+        "Procesador: Intel Core 2 Quad a 2,4 GHz o AMD Phenom II X4 a 3,4 GHz",
+        "Memoria: 4 GB",
+        "Gráficos: GeForce serie 9800 o Radeon HD 7770, con 512 MB de VRAM"
+      ],
+      "recommended": [
+        "Sistema: Windows 10",
+        "Procesador: Intel Core i5-3570 o AMD Phenom II X4 a 3,4 GHz",
+        "Memoria: 4 GB",
+        "Gráficos: GeForce GTX 650 o Radeon HD 7770, con 512 MB de VRAM"
+      ]
+    }
+  },
+  "horizon-zero-dawn-remastered": {
+    "steamAppId": 2561580,
+    "steamTitle": "Horizon Zero Dawn™ Remastered",
+    "source": "https://store.steampowered.com/app/2561580/",
+    "metadataSource": "https://www.playstation.com/en-us/games/horizon-zero-dawn/horizon-zero-dawn-remastered-pc/",
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2561580/header.jpg?t=1750952943",
+    "developer": "Guerrilla Games, Nixxes Software",
+    "publisher": "PlayStation Publishing LLC",
+    "releaseDate": "2024-10-31",
+    "modes": [
+      "Un jugador"
+    ],
+    "controller": "Completa",
+    "languages": [
+      {
+        "name": "Español de España",
+        "audio": true
+      },
+      {
+        "name": "Inglés",
+        "audio": true
+      },
+      {
+        "name": "Francés",
+        "audio": true
+      },
+      {
+        "name": "Italiano",
+        "audio": true
+      },
+      {
+        "name": "Alemán",
+        "audio": true
+      },
+      {
+        "name": "Árabe",
+        "audio": true
+      },
+      {
+        "name": "Danés",
+        "audio": false
+      },
+      {
+        "name": "Holandés",
+        "audio": false
+      },
+      {
+        "name": "Finés",
+        "audio": false
+      },
+      {
+        "name": "Japonés",
+        "audio": false
+      },
+      {
+        "name": "Coreano",
+        "audio": false
+      },
+      {
+        "name": "Noruego",
+        "audio": false
+      },
+      {
+        "name": "Polaco",
+        "audio": true
+      },
+      {
+        "name": "Portugués de Brasil",
+        "audio": true
+      },
+      {
+        "name": "Portugués de Portugal",
+        "audio": true
+      },
+      {
+        "name": "Ruso",
+        "audio": true
+      },
+      {
+        "name": "Chino simplificado",
+        "audio": false
+      },
+      {
+        "name": "Español de Hispanoamérica",
+        "audio": true
+      },
+      {
+        "name": "Sueco",
+        "audio": false
+      },
+      {
+        "name": "Chino tradicional",
+        "audio": false
+      }
+    ],
+    "mediaSource": "https://www.playstation.com/en-us/games/horizon-zero-dawn/horizon-zero-dawn-remastered-pc/",
+    "screenshots": [
+      {
+        "url": "https://gmedia.playstation.com/is/image/SIEPDC/horizon-zero-dawn-remastered-PC-Volcano-screenshot-07-en-19sept25?%24100px%24="
+      },
+      {
+        "url": "https://gmedia.playstation.com/is/image/SIEPDC/horizon-zero-dawn-remastered-PC-Jungle-screenshot-03-en-19sept25?%24100px%24="
+      },
+      {
+        "url": "https://gmedia.playstation.com/is/image/SIEPDC/horizon-zero-dawn-remastered-PC-Meridian-screenshot-04-en-19sept25?%24100px%24="
+      },
+      {
+        "url": "https://gmedia.playstation.com/is/image/SIEPDC/horizon-zero-dawn-remastered-PC-Heroshot-screenshot-02-en-19sept25?%24100px%24="
+      },
+      {
+        "url": "https://gmedia.playstation.com/is/image/SIEPDC/horizon-zero-dawn-remastered-PC-Ruins-screenshot-05-en-19sept25?%24100px%24="
+      }
+    ],
+    "banner": "https://gmedia.playstation.com/is/image/SIEPDC/horizon-zero-dawn-remastered-PC-Volcano-screenshot-07-en-19sept25?%24100px%24=",
+    "requirements": {
+      "minimum": [
+        "Sistema: Windows 10 de 64 bits (1909 o posterior)",
+        "Procesador: Intel Core i3-8100 o AMD Ryzen 3 1300X",
+        "Memoria: 16 GB",
+        "Gráficos: GeForce GTX 1650 o Radeon RX 5500 XT con 4 GB",
+        "Almacenamiento: SSD de 135 GB"
+      ],
+      "recommended": [
+        "Sistema: Windows 10 de 64 bits (1909 o posterior)",
+        "Procesador: Intel Core i5-8600 o AMD Ryzen 5 3600",
+        "Memoria: 16 GB",
+        "Gráficos: GeForce RTX 3060 o Radeon RX 5700",
+        "Almacenamiento: SSD de 135 GB"
+      ]
+    }
+  }
+}

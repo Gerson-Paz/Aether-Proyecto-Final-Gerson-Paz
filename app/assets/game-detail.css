@@ -1,0 +1,152 @@
+.game-artwork img { opacity: 0; transition: opacity .18s ease; }
+.game-artwork--loaded img { opacity: 1; }
+.game-artwork--loaded .game-artwork-title,
+.game-artwork--loaded .game-artwork-orbit { visibility: hidden; }
+.featured-slide .game-artwork-title { display: none; }
+
+.game-product-heading { margin: 0 0 1.35rem; }
+.game-product-heading .game-genre-list { margin-top: .75rem; }
+.game-product-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2.2fr) minmax(15rem, 1fr);
+  gap: clamp(.8rem, 2vw, 1.35rem);
+  align-items: start;
+}
+.game-product-main, .game-product-side { display: grid; min-width: 0; gap: 1rem; }
+.game-gallery, .game-product-panel {
+  overflow: hidden;
+  border: 1px solid var(--aether-line);
+  border-radius: .9rem;
+  background: var(--aether-panel);
+}
+
+.game-viewer { position: relative; aspect-ratio: 16 / 9; background: #100c19; }
+.game-viewer iframe, .game-viewer-image,
+.game-viewer .game-artwork, .game-gallery-thumb .game-artwork,
+.game-lightbox-picture .game-artwork { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.game-viewer .game-artwork img { object-fit: contain; background: #100c19; }
+.game-viewer-image { animation: game-media-in .23s ease both; }
+@keyframes game-media-in { from { opacity: .55; } to { opacity: 1; } }
+.game-viewer .game-artwork-title,
+.game-lightbox-picture .game-artwork-title { font-size: clamp(.95rem, 2vw, 1.55rem); inset: auto 1rem .8rem; }
+
+.game-viewer-expand {
+  position: absolute;
+  right: .6rem;
+  bottom: .6rem;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  padding: .45rem .65rem;
+  border: 1px solid #ffffff35;
+  border-radius: .5rem;
+  background: #100c19e8;
+  color: white;
+  font-size: .82rem;
+  cursor: pointer;
+}
+.game-viewer-expand:hover { background: var(--aether-card); }
+
+.game-gallery-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .35rem .7rem;
+  padding: .55rem .75rem;
+}
+.game-gallery-toolbar p { font-size: .85rem; font-weight: 650; }
+.game-gallery-toolbar p span { margin-left: .35rem; color: var(--aether-muted); font-size: .73rem; }
+.game-gallery-arrows { display: flex; gap: .35rem; margin-left: auto; }
+.game-gallery-thumbs {
+  display: flex;
+  gap: .45rem;
+  overflow: auto;
+  padding: .2rem .75rem .75rem;
+  scroll-snap-type: x proximity;
+  scroll-behavior: smooth;
+}
+.game-gallery-thumb {
+  position: relative;
+  flex: 0 0 clamp(4.5rem, 12vw, 8rem);
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 2px solid transparent;
+  border-radius: .48rem;
+  background: var(--aether-card);
+  cursor: pointer;
+  scroll-snap-align: start;
+  transition: border-color .17s ease, filter .17s ease;
+}
+.game-gallery-thumb:hover { filter: brightness(1.18); }
+.game-gallery-thumb[aria-pressed="true"] { border-color: var(--aether-accent); }
+.game-gallery-thumb .game-artwork-title { display: none; }
+.game-gallery-thumb .game-artwork-orbit { font-size: .92rem; width: 29%; }
+.game-gallery-play, .game-gallery-thumb-number {
+  position: absolute;
+  z-index: 1;
+  color: white;
+  background: #100c19d9;
+}
+.game-gallery-play {
+  top: 50%;
+  left: 50%;
+  display: grid;
+  place-items: center;
+  width: 1.65rem;
+  height: 1.65rem;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+.game-gallery-thumb-number { right: .24rem; bottom: .18rem; padding: 0 .25rem; border-radius: .26rem; font-size: .7rem; }
+
+.game-lightbox {
+  width: min(calc(100vw - 1.5rem), 70rem);
+  max-height: calc(100dvh - 1.5rem);
+  margin: auto;
+  padding: 0;
+  border: 1px solid #a78bfa73;
+  border-radius: .8rem;
+  background: var(--aether-panel);
+  color: white;
+}
+.game-lightbox[open] { animation: game-media-in .2s ease; }
+.game-lightbox::backdrop { background: #100c19dc; }
+.game-lightbox-panel { display: grid; gap: .55rem; padding: .6rem; }
+.game-lightbox header { display: flex; align-items: center; justify-content: space-between; gap: .55rem; padding: .1rem .25rem; }
+.game-lightbox-picture { position: relative; height: min(69dvh, 54vw); }
+.game-lightbox-picture img { object-fit: contain; }
+
+.game-product-about, .game-product-requirements, .game-product-facts { padding: clamp(.85rem, 2vw, 1.3rem); }
+.game-product-panel h2 { font-size: 1.05rem; font-weight: 750; }
+.game-product-about p, .game-product-price p {
+  margin-top: .6rem;
+  color: var(--aether-muted);
+  line-height: 1.65;
+}
+.game-product-cover .game-artwork { aspect-ratio: 460 / 215; }
+.game-card .game-artwork--cover img { object-fit: contain; }
+.game-product-price-body { padding: .85rem 1.05rem 1.1rem; }
+.game-product-price strong { display: block; color: var(--game-accent-text); font-size: 1.7rem; margin-top: .25rem; }
+.game-product-price p { border-top: 1px solid var(--aether-line); padding-top: .65rem; font-size: .83rem; }
+
+.game-product-facts dl { display: grid; gap: .6rem; margin-top: .8rem; }
+.game-product-facts dl div { padding-bottom: .55rem; border-bottom: 1px solid var(--aether-line); }
+.game-product-facts dt,
+.game-language-missing { font-size: .8rem; color: var(--aether-muted); }
+.game-product-facts dd { margin-top: .2rem; font-size: .88rem; }
+.game-language-list, .game-language-missing { margin: .75rem 0 .35rem; }
+.game-language-list summary { font-size: .88rem; cursor: pointer; }
+.game-language-list ul { display: grid; gap: .3rem; margin: .45rem 0; color: var(--aether-muted); font-size: .8rem; }
+.game-language-list small { color: var(--game-accent-text); margin-left: .25rem; }
+
+.game-requirements-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; margin-top: .75rem; }
+.game-requirements-tier { padding: .75rem; border: 1px solid var(--aether-line); border-radius: .65rem; background: var(--aether-bg); }
+.game-requirements-tier h3 { margin-bottom: .45rem; color: var(--game-accent-text); font-size: .87rem; font-weight: 700; }
+.game-requirements-tier ul { display: grid; gap: .35rem; }
+.game-requirements-tier li, .game-requirements-tier p { color: var(--aether-muted); font-size: .82rem; line-height: 1.45; overflow-wrap: anywhere; }
+
+@media (max-width: 62rem) { .game-product-layout { grid-template-columns: minmax(0, 1.65fr) minmax(13rem, 1fr); } }
+@media (max-width: 49rem) { .game-product-layout { grid-template-columns: 1fr; } }
+@media (max-width: 29rem) { .game-requirements-grid { grid-template-columns: 1fr; } }
