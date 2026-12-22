@@ -15,6 +15,7 @@ function select(id: string) {
   <section class="aether-chat-history" aria-label="Historial de conversaciones">
     <p v-if="!entries.length" class="text-sm text-muted">Aún no hay conversaciones.</p>
     <button v-for="entry in entries" :key="entry.id" type="button"
+      :aria-label="`Abrir conversación: ${entry.title}`"
       :aria-current="chat.active.id === entry.id ? 'true' : undefined" @click="select(entry.id)">
       {{ entry.title }}
     </button>

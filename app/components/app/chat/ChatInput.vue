@@ -23,7 +23,9 @@ function submit() {
   <form ref="form" class="composer" @submit.prevent="submit">
     <UTextarea
       v-model="message"
-      aria-label="Mensaje"
+      aria-label="Mensaje para Aether AI"
+      aria-describedby="aether-chat-input-hint"
+      aria-keyshortcuts="Enter"
       placeholder="Escribe a Aether AI…"
       :maxlength="600"
       autoresize
@@ -42,5 +44,8 @@ function submit() {
       aria-label="Detener generación" @click="emit('stop')" />
     <UButton v-else class="chat-action" type="submit" icon="i-lucide-arrow-up"
       aria-label="Enviar mensaje" :disabled="!valid" />
+    <span id="aether-chat-input-hint" class="sr-only">
+      Presiona Enter para enviar y Shift+Enter para una nueva línea.
+    </span>
   </form>
 </template>

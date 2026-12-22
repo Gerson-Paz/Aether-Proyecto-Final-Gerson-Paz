@@ -115,7 +115,7 @@ onBeforeUnmount(() => {
           <NuxtLink :to="link.to"><UIcon name="i-lucide-arrow-up-right" /> {{ link.title }}</NuxtLink>
         </li>
       </ul>
-      <p v-if="m.notice" role="status" class="text-sm text-muted">
+      <p v-if="m.notice" class="text-sm text-muted">
         {{ m.notice }}
       </p>
       <footer class="mt-1 flex flex-wrap items-center gap-2 text-xs text-muted">
@@ -123,6 +123,7 @@ onBeforeUnmount(() => {
           v-if="m.role === 'user'"
           variant="ghost"
           size="xs"
+          aria-label="Editar y reenviar mi mensaje"
           :disabled="busy || !ready"
           @click="$emit('edit', m.id)"
           >Editar</UButton
@@ -133,6 +134,7 @@ onBeforeUnmount(() => {
             variant="ghost"
             size="xs"
             icon="i-lucide-copy"
+            aria-label="Copiar respuesta de Aether AI"
             @click="copyText(parsed(m).cleanContent)"
             >Copiar</UButton
           >
@@ -141,6 +143,7 @@ onBeforeUnmount(() => {
             icon="i-lucide-volume-2"
             variant="ghost"
             size="xs"
+            :aria-label="speaking === m.id ? 'Detener lectura en voz alta' : 'Leer respuesta en voz alta'"
             @click="speaking === m.id ? stop() : read(m)"
             >{{ speaking === m.id ? "Detener lectura" : "Leer" }}</UButton
           >
@@ -149,6 +152,7 @@ onBeforeUnmount(() => {
             variant="ghost"
             size="xs"
             icon="i-lucide-rotate-ccw"
+            :aria-label="m.notice ? 'Reintentar respuesta de Aether AI' : 'Regenerar respuesta de Aether AI'"
             :disabled="busy || (!ready && !m.notice)"
             @click="$emit('regenerate')"
             >{{ m.notice ? "Reintentar respuesta" : "Regenerar" }}</UButton
@@ -156,6 +160,6 @@ onBeforeUnmount(() => {
         </template>
       </footer>
     </article>
-    <small role="status">{{ feedback }}</small>
+    <small role="status" aria-live="polite" aria-atomic="true">{{ feedback }}</small>
   </div>
 </template>

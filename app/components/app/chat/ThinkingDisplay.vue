@@ -19,6 +19,7 @@
         color="neutral"
         variant="soft"
         size="sm"
+        :aria-label="isOpen ? 'Ocultar proceso de razonamiento' : 'Mostrar proceso de razonamiento'"
         trailing-icon="i-lucide-chevron-down"
         :ui="{
           trailingIcon:
@@ -28,6 +29,7 @@
         <div class="flex items-center gap-2">
           <UIcon
             name="i-lucide-brain"
+            aria-hidden="true"
             class="h-4 w-4" />
           <span>Proceso de razonamiento</span>
         </div>

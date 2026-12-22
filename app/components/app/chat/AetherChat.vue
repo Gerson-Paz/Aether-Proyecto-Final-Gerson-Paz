@@ -33,10 +33,20 @@ const statusLabel = computed(() => ({
 const generation = shallowRef<{ chatId: string; controller: AbortController }>();
 const busy = computed(() => generation.value?.chatId === chat.active.id);
 const generating = computed(() => !!generation.value);
+const hasStreamedText = ref(false);
 const progressLabel = computed(() => {
   if (!busy.value) return "Ollama está respondiendo en otro chat.";
-  return chat.messages.at(-1)?.content ? "Generando respuesta…" : "Esperando respuesta de Ollama…";
+  return hasStreamedText.value ? "Generando respuesta…" : "Esperando respuesta de Ollama…";
 });
+const liveMessage = ref("");
+let liveMessageId = 0;
+function announce(message: string) {
+  const id = ++liveMessageId;
+  liveMessage.value = "";
+  void nextTick(() => {
+    if (id === liveMessageId) liveMessage.value = message;
+  });
+}
 const retrying = ref(false);
 const actionsLocked = computed(() => generating.value || retrying.value);
 const showHistory = ref(false);
@@ -137,27 +147,44 @@ async function generate() {
   if (exactReply) {
     answer.content = exactReply;
     answer.catalogReply = true;
+    announce("Respuesta del catálogo de AETHER lista.");
     return;
   }
   const messages = buildCatalogChat(latest.content, selection, recent);
   const controller = new AbortController();
   generation.value = { chatId: id, controller };
+  hasStreamedText.value = false;
   answer.model = AETHER_MODEL;
+  announce(progressLabel.value);
   try {
     await consumeAetherStream(async (signal) => {
       await verifyLocalModel(AETHER_MODEL, signal);
       return streamChat({ model: AETHER_MODEL, stream: true, messages, options: { num_ctx: 2048 } }, signal);
-    }, controller, (text) => { answer.content += text; });
-    if (!answer.content.trim()) answer.notice = "Ollama no devolvió texto. Puedes reintentar la respuesta.";
-  } catch {
-    if (controller.signal.reason?.name === "TimeoutError") {
-      answer.notice = "Ollama tardó demasiado en enviar datos. Puedes reintentar la respuesta.";
-    } else if (controller.signal.aborted) {
-      answer.notice = "Generación detenida.";
+    }, controller, (text) => {
+      answer.content += text;
+      if (!hasStreamedText.value) {
+        hasStreamedText.value = true;
+        announce(progressLabel.value);
+      }
+    });
+    if (!answer.content.trim()) {
+      answer.notice = "Ollama no devolvió texto. Puedes reintentar la respuesta.";
+      announce(answer.notice);
     } else {
-      answer.notice = "Se interrumpió la respuesta de Ollama. Puedes reintentar cuando se restablezca la conexión.";
+      announce("Respuesta de Aether AI completada.");
+    }
+  } catch {
+    let notice: string;
+    if (controller.signal.reason?.name === "TimeoutError") {
+      notice = "Ollama tardó demasiado en enviar datos. Puedes reintentar la respuesta.";
+    } else if (controller.signal.aborted) {
+      notice = "Generación detenida.";
+    } else {
+      notice = "Se interrumpió la respuesta de Ollama. Puedes reintentar cuando se restablezca la conexión.";
       void refresh();
     }
+    answer.notice = notice;
+    announce(notice);
   } finally {
     generation.value = undefined;
   }
@@ -206,31 +233,36 @@ function newChat() {
 
 <template>
   <Transition name="aether-panel">
-    <section v-show="open" id="aether-chat-panel" class="aether-chat-panel" aria-labelledby="aether-chat-title">
+    <section v-show="open" id="aether-chat-panel" class="aether-chat-panel" role="dialog"
+      aria-modal="false" aria-labelledby="aether-chat-title">
       <header class="aether-chat-header">
         <img :src="aetherLogoPaths.icon" alt="" width="40" height="40" class="aether-chat-avatar" />
         <div class="min-w-0 flex-1">
           <h2 id="aether-chat-title">Aether AI</h2>
           <p class="break-all">{{ AETHER_MODEL }}</p>
         </div>
-        <UButton icon="i-lucide-history" variant="ghost" color="neutral" aria-label="Historial"
+        <UButton icon="i-lucide-history" variant="ghost" color="neutral" aria-label="Historial de conversaciones"
           :aria-expanded="showHistory" aria-controls="aether-chat-history" @click="showHistory = !showHistory" />
-        <UButton icon="i-lucide-square-pen" variant="ghost" color="neutral" aria-label="Nuevo chat" @click="newChat" />
+        <UButton icon="i-lucide-square-pen" variant="ghost" color="neutral" aria-label="Crear nuevo chat" @click="newChat" />
         <button ref="closeButton" type="button" class="aether-chat-close" aria-label="Cerrar Aether AI" @click="open = false">
           <UIcon name="i-lucide-x" />
         </button>
       </header>
       <div class="aether-chat-status">
-        <span role="status"><i :class="{ 'is-ready': ready }" />{{ statusLabel }}</span>
+        <span role="status" aria-live="polite" aria-atomic="true">
+          <i :class="{ 'is-ready': ready }" aria-hidden="true" />{{ statusLabel }}
+        </span>
         <UButton v-if="status === 'offline' || status === 'missing'" icon="i-lucide-refresh-cw"
-          size="xs" variant="soft" @click="refresh">Reintentar</UButton>
+          size="xs" variant="soft" aria-label="Reintentar conexión con Ollama" @click="refresh">Reintentar</UButton>
       </div>
+      <p class="sr-only" role="status" aria-live="polite" aria-atomic="true">{{ liveMessage }}</p>
       <p v-if="activeGame" class="aether-chat-context">
         <UIcon name="i-lucide-gamepad-2" /> {{ activeGame.title }}
       </p>
       <AppChatHistory v-show="showHistory" id="aether-chat-history" @select="showHistory = false" />
-      <p v-if="chat.storageError" role="alert" class="px-4 py-2 text-sm text-error">{{ chat.storageError }}</p>
-      <div ref="scrollArea" class="aether-chat-scroll" @scroll.passive="trackScroll">
+      <p v-if="chat.storageError" role="alert" aria-live="assertive" class="px-4 py-2 text-sm text-error">{{ chat.storageError }}</p>
+      <div ref="scrollArea" class="aether-chat-scroll" role="region" aria-label="Conversación con Aether AI"
+        aria-live="off" :aria-busy="busy" tabindex="0" @scroll.passive="trackScroll">
         <AppChatDisplay v-if="chat.hasMessages" :key="chat.active.id" :messages="chat.messages"
           :busy="actionsLocked" :ready="ready" :visible="open" @edit="edit" @regenerate="regenerate" />
         <div v-else class="aether-chat-welcome">
@@ -240,14 +272,15 @@ function newChat() {
         </div>
       </div>
       <div v-if="generating" class="aether-chat-progress">
-        <span role="status">
-          <UIcon name="i-lucide-loader-circle" class="motion-safe:animate-spin" />
+        <span>
+          <UIcon name="i-lucide-loader-circle" aria-hidden="true" class="motion-safe:animate-spin" />
           {{ progressLabel }}
         </span>
-        <UButton v-if="!busy" size="xs" variant="ghost" @click="stop">Detener</UButton>
+        <UButton v-if="!busy" size="xs" variant="ghost" aria-label="Detener generación en curso" @click="stop">Detener</UButton>
       </div>
       <div v-if="activeGame || !chat.hasMessages" class="aether-chat-suggestions">
         <button v-for="suggestion in suggestions" :key="suggestion.label" type="button"
+          :aria-label="`Usar sugerencia ${suggestion.label}: ${suggestion.question}`"
           :disabled="actionsLocked" @click="input?.setDraft(suggestion.question)">
           {{ suggestion.label }}
         </button>
