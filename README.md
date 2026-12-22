@@ -155,3 +155,23 @@ referencia para este prototipo académico.
 
 AETHER es una adaptación académica realizada por
 Gerson Miguel Paz Pantoja.
+
+## Mejoras realizadas mediante OpenCode
+
+Proveedor: OpenCode API.
+Modelo: DeepSeek V4.1 Flash 1214 Free.
+
+- Tarea 1: mejoras de accesibilidad del panel Aether AI.
+- Tarea 2: manejo de errores, cancelaciones, reconexiones y pruebas de regresión.
+
+### Resultados finales
+
+- 121 pruebas unitarias y simuladas aprobadas.
+- 12 pruebas de integración real con Ollama aprobadas.
+- Total: 133 de 133 pruebas aprobadas.
+- 13 archivos de pruebas aprobados.
+- Tiempo de ejecución registrado: 11,57 segundos.
+- Modelo utilizado: qwen-coder-gerson:latest.
+- Compilación estática exitosa.
+
+Las evidencias de ambas intervenciones están disponibles en la carpeta evidencias/.
