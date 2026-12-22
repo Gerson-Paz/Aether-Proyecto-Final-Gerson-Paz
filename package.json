@@ -16,7 +16,7 @@
     "test:unit": "vitest run test/stores test/composables"
   },
   "dependencies": {
-    "@nuxt/ui": "^4.0.0",
+    "@nuxt/ui": "^4.13.3",
     "@pinia/nuxt": "^0.9.0",
     "@types/uuid": "^10.0.0",
     "@vueuse/nuxt": "^14.2.1",
